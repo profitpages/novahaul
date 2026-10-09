@@ -1,0 +1,80 @@
+{% assign featured = section.settings.product %}{% if featured != blank %}<section class="nova-module module-{{ section.settings.palette }}" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px"><div class="container"><div class="spotlight-layout"><div class="module-image ratio-square">{% if section.settings.image %}{{ section.settings.image | image_url: width: 1200 | image_tag: loading: 'lazy' }}{% else %}{{ featured.featured_image | image_url: width: 1200 | image_tag: loading: 'lazy' }}{% endif %}</div><div class="spotlight-copy"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h2>{{ featured.title | escape }}</h2><div class="rte">{{ section.settings.text }}</div>{% render 'price', item: featured %}<a class="btn" href="{{ featured.url }}">Discover the details ↗</a></div></div></div></section>{% elsif request.design_mode %}<div class="section container"><p>Select a product to display the spotlight.</p></div>{% endif %}
+{% schema %}
+{
+  "name": "Product spotlight",
+  "settings": [
+    {
+      "type": "select",
+      "id": "palette",
+      "label": "Color palette",
+      "options": [
+        {
+          "value": "paper",
+          "label": "Cream"
+        },
+        {
+          "value": "stone",
+          "label": "Soft surface"
+        },
+        {
+          "value": "ink",
+          "label": "Navy"
+        }
+      ],
+      "default": "paper"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "SPOTLIGHT PICK"
+    },
+    {
+      "type": "product",
+      "id": "product",
+      "label": "Product"
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Image override"
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Verified product benefits"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product spotlight"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}

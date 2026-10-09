@@ -1,0 +1,218 @@
+<section class="nova-module module-{{ section.settings.scheme }} multicolumn" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px" aria-labelledby="ModuleTitle-{{ section.id }}"><div class="container">{% render 'module-heading', section: section %}
+<div class="feature-columns" style="--columns:{{ section.settings.columns }}">{% for block in section.blocks %}<article class="feature-column" {{ block.shopify_attributes }}>{% if section.settings.show_images %}<div class="module-image column-image ratio-{{ section.settings.ratio }}">{% render 'module-image', image: block.settings.image, fallback: block.settings.fallback, alt: block.settings.alt %}</div>{% endif %}<span class="column-number">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span><h3>{{ block.settings.heading | escape }}</h3><div class="rte">{{ block.settings.text }}</div>{% if block.settings.button != blank and block.settings.link != blank %}<a class="text-link" href="{{ block.settings.link }}">{{ block.settings.button | escape }}</a>{% endif %}</article>{% endfor %}</div></div></section>
+
+{% schema %}
+{
+  "name": "Multicolumn features",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "Our point of view"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The details that matter."
+    },
+    {
+      "type": "richtext",
+      "id": "intro",
+      "label": "Introduction"
+    },
+    {
+      "type": "select",
+      "id": "scheme",
+      "label": "Palette",
+      "options": [
+        {
+          "value": "paper",
+          "label": "Ivory"
+        },
+        {
+          "value": "stone",
+          "label": "Stone"
+        },
+        {
+          "value": "ink",
+          "label": "Ink"
+        }
+      ],
+      "default": "paper"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top spacing",
+      "min": 24,
+      "max": 120,
+      "step": 8,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom spacing",
+      "min": 24,
+      "max": 120,
+      "step": 8,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "columns",
+      "label": "Desktop columns",
+      "min": 2,
+      "max": 4,
+      "step": 1,
+      "default": 3
+    },
+    {
+      "type": "checkbox",
+      "id": "show_images",
+      "label": "Show images",
+      "default": true
+    },
+    {
+      "type": "select",
+      "id": "ratio",
+      "label": "Image proportions",
+      "options": [
+        {
+          "value": "landscape",
+          "label": "Landscape"
+        },
+        {
+          "value": "square",
+          "label": "Square"
+        },
+        {
+          "value": "portrait",
+          "label": "Portrait"
+        }
+      ],
+      "default": "landscape"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Multicolumn features",
+      "blocks": [
+        {
+          "type": "column",
+          "settings": {
+            "heading": "Made for your routine.",
+            "fallback": "nova-hero"
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "heading": "Practical by design.",
+            "fallback": "nova-bottle"
+          }
+        },
+        {
+          "type": "column",
+          "settings": {
+            "heading": "Easy to make yours.",
+            "fallback": "nova-workday"
+          }
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "column",
+      "name": "Feature column",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "select",
+          "id": "fallback",
+          "label": "Bundled editorial",
+          "options": [
+            {
+              "value": "nova-remote",
+              "label": "Workspace"
+            },
+            {
+              "value": "nova-hero",
+              "label": "Shopping essentials story"
+            },
+            {
+              "value": "nova-headphones-case",
+              "label": "Texture"
+            },
+            {
+              "value": "nova-workspace",
+              "label": "Craftsmanship"
+            },
+            {
+              "value": "nova-workday",
+              "label": "Wardrobe"
+            },
+            {
+              "value": "nova-desk-set",
+              "label": "Desk essentials"
+            },
+            {
+              "value": "nova-bottle",
+              "label": "Wellness essentials"
+            },
+            {
+              "value": "nova-wellness-set",
+              "label": "Everyday sets"
+            }
+          ],
+          "default": "nova-remote"
+        },
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "Image description",
+          "default": "NOVAHAUL editorial"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "A practical upgrade."
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "Body",
+          "default": "<p>Share a detail about your brand, your products or your service.</p>"
+        },
+        {
+          "type": "text",
+          "id": "button",
+          "label": "Link label"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "Link destination"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 8
+}
+{% endschema %}

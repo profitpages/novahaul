@@ -1,0 +1,122 @@
+{% if section.settings.video != blank or section.settings.poster != blank or request.design_mode %}
+<section class="nova-module module-{{ section.settings.palette }}" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px"><div class="container"><div class="video-demo-layout"><div>{% if section.settings.heading != blank %}<div class="module-heading"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h2>{{ section.settings.heading | escape }}</h2><div class="rte module-intro">{{ section.settings.text }}</div></div>{% endif %}{% if section.settings.transcript != blank %}<details class="review-transcript"><summary>Read video transcript</summary><div class="rte">{{ section.settings.transcript }}</div></details>{% endif %}{% if section.settings.link != blank %}<a class="btn btn-outline" href="{{ section.settings.link }}">{{ section.settings.label | escape }}</a>{% endif %}</div><div class="demo-video">{% if section.settings.video != blank %}{% capture video_markup %}{{ section.settings.video | video_tag: controls: true, autoplay: false, loop: false, muted: false, preload: 'none', image_size: '1200x', 'data-nova-video': '', 'aria-label': section.settings.heading, crossorigin: 'anonymous' }}{% endcapture %}{% if section.settings.captions != blank %}{% capture track_markup %}<track kind="captions" src="{{ section.settings.captions | escape }}" srclang="{{ section.settings.caption_language | escape }}" label="{{ section.settings.caption_label | escape }}" default>{% endcapture %}{% assign track_markup = track_markup | append: '</video>' %}{{ video_markup | replace: '</video>', track_markup }}{% else %}{{ video_markup }}{% endif %}{% elsif section.settings.poster != blank %}{{ section.settings.poster | image_url: width: 1200 | image_tag: loading: 'lazy' }}{% elsif request.design_mode %}<div class="empty-module">Select a Shopify-hosted product video.</div>{% endif %}</div></div></div></section>
+
+{% endif %}
+{% schema %}
+{
+  "name": "Product video demo",
+  "settings": [
+    {
+      "type": "select",
+      "id": "palette",
+      "label": "Color palette",
+      "options": [
+        {
+          "value": "paper",
+          "label": "Cream"
+        },
+        {
+          "value": "stone",
+          "label": "Soft surface"
+        },
+        {
+          "value": "ink",
+          "label": "Navy"
+        }
+      ],
+      "default": "paper"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "IN ACTION"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "See how it fits into your day."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Introduction"
+    },
+    {
+      "type": "video",
+      "id": "video",
+      "label": "Shopify video"
+    },
+    {
+      "type": "image_picker",
+      "id": "poster",
+      "label": "Image until video selected"
+    },
+    {
+      "type": "url",
+      "id": "captions",
+      "label": "WebVTT captions URL"
+    },
+    {
+      "type": "text",
+      "id": "caption_language",
+      "label": "Caption language code",
+      "default": "en"
+    },
+    {
+      "type": "text",
+      "id": "caption_label",
+      "label": "Caption language label",
+      "default": "English"
+    },
+    {
+      "type": "richtext",
+      "id": "transcript",
+      "label": "Transcript"
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Button link"
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Button label",
+      "default": "Explore this product"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product video demo"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}

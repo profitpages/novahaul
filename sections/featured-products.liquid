@@ -1,0 +1,96 @@
+<section class="nova-module module-{{ section.settings.palette }}" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px"><div class="container">{% if section.settings.heading != blank %}<div class="module-heading"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h2>{{ section.settings.heading | escape }}</h2><div class="rte module-intro">{{ section.settings.text }}</div></div>{% endif %}{% assign featured_collection = section.settings.collection %}<div class="product-grid">{% if featured_collection != blank %}{% for item in featured_collection.products limit: section.settings.limit %}{% render 'product-card', card_product: item %}{% endfor %}{% elsif request.design_mode %}{% for i in (1..4) %}<article class="product-card">{{ 'product-1' | placeholder_svg_tag: 'module-placeholder' }}<p>Choose a collection in the editor</p></article>{% endfor %}{% endif %}</div>{% if featured_collection != blank %}<div class="center-action"><a class="btn btn-outline" href="{{ featured_collection.url }}">{{ section.settings.label | escape }}</a></div>{% endif %}</div></section>
+{% schema %}
+{
+  "name": "Featured product grid",
+  "settings": [
+    {
+      "type": "select",
+      "id": "palette",
+      "label": "Color palette",
+      "options": [
+        {
+          "value": "paper",
+          "label": "Cream"
+        },
+        {
+          "value": "stone",
+          "label": "Soft surface"
+        },
+        {
+          "value": "ink",
+          "label": "Navy"
+        }
+      ],
+      "default": "paper"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "THE EVERYDAY EDIT"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Small upgrades. Big possibilities."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Introduction"
+    },
+    {
+      "type": "collection",
+      "id": "collection",
+      "label": "Collection"
+    },
+    {
+      "type": "range",
+      "id": "limit",
+      "label": "Products",
+      "min": 4,
+      "max": 12,
+      "step": 4,
+      "default": 8
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "View collection label",
+      "default": "Explore the collection"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Featured product grid"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}

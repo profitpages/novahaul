@@ -1,0 +1,34 @@
+{% if section.blocks.size > 0 %}<section class="benefits container" aria-label="Store services">{% for block in section.blocks %}<span {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</span>{% endfor %}</section>{% endif %}
+
+{% schema %}
+{
+  "name": "Service notes",
+  "settings": [],
+  "max_blocks": 3,
+  "blocks": [
+    {
+      "type": "note",
+      "name": "Service note",
+      "settings": [
+        {
+          "type": "text",
+          "id": "text",
+          "label": "Text",
+          "default": "Everyday upgrades"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Service notes"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}

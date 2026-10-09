@@ -1,0 +1,8 @@
+<section class="page-narrow"><span class="eyebrow">We are here to help</span><h1>{{ page.title | default: 'Stay in touch.' | escape }}</h1><div class="rte">{{ page.content }}</div>{% form 'contact', class: 'contact-form' %}{% if form.posted_successfully? %}<p role="status">Thank you. Your message has reached our team.</p>{% endif %}{% if form.errors %}<div class="form-error" role="alert">{{ form.errors | default_errors }}</div>{% endif %}<label for="ContactName">Name</label><input id="ContactName" name="contact[name]" type="text" autocomplete="name" value="{{ form.name | default: customer.name | escape }}" required><label for="ContactEmail">Email</label><input id="ContactEmail" type="email" name="contact[email]" autocomplete="email" value="{{ form.email | default: customer.email | escape }}" required><label for="ContactMessage">Your note</label><textarea id="ContactMessage" name="contact[body]" rows="6" required>{{ form.body | escape }}</textarea><button class="btn" type="submit">Send your note ↗</button>{% endform %}</section>
+
+{% schema %}
+{
+  "name": "Contact",
+  "settings": []
+}
+{% endschema %}

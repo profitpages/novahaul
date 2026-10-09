@@ -1,0 +1,25 @@
+{
+  "current": {
+    "brand_name": "NOVAHAUL",
+    "color_background": "#faf8f3",
+    "color_text": "#242455",
+    "color_accent": "#b3473a",
+    "color_surface": "#efebe2",
+    "color_border": "#dedbd3",
+    "shipping_progress": false,
+    "shipping_threshold": 60,
+    "shipping_currency": "USD",
+    "shipping_country": "US",
+    "shipping_qualified": "Free shipping threshold reached. Eligibility confirmed at checkout."
+  },
+  "presets": {
+    "NOVAHAUL": {
+      "brand_name": "NOVAHAUL",
+      "color_background": "#faf8f3",
+      "color_text": "#242455",
+      "color_accent": "#b3473a",
+      "color_surface": "#efebe2",
+      "color_border": "#dedbd3"
+    }
+  }
+}

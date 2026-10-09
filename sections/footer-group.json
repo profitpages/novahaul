@@ -1,0 +1,33 @@
+{
+  "type": "footer",
+  "name": "Footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "settings": {},
+      "blocks": {
+        "shop": {
+          "type": "menu",
+          "settings": {
+            "heading": "Explore",
+            "menu": "main-menu"
+          }
+        },
+        "care": {
+          "type": "menu",
+          "settings": {
+            "heading": "Customer care",
+            "menu": "footer"
+          }
+        }
+      },
+      "block_order": [
+        "shop",
+        "care"
+      ]
+    }
+  },
+  "order": [
+    "footer"
+  ]
+}

@@ -1,0 +1,137 @@
+{% assign filled = 0 %}{% for block in section.blocks %}{% if block.settings.feature != blank and block.settings.ours != blank %}{% assign filled = filled | plus: 1 %}{% endif %}{% endfor %}{% if filled > 0 or request.design_mode %}
+<section class="nova-module module-{{ section.settings.palette }}" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px"><div class="container">{% if section.settings.heading != blank %}<div class="module-heading"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h2>{{ section.settings.heading | escape }}</h2><div class="rte module-intro">{{ section.settings.text }}</div></div>{% endif %}{% if section.blocks.size > 0 %}<div class="table-scroll"><table class="comparison-table"><caption class="visually-hidden">{{ section.settings.heading | escape }}</caption><thead><tr><th scope="col">{{ section.settings.feature_label | escape }}</th><th scope="col">{{ section.settings.our_label | escape }}</th><th scope="col">{{ section.settings.other_label | escape }}</th></tr></thead><tbody>{% for block in section.blocks %}<tr {{ block.shopify_attributes }}><th scope="row">{{ block.settings.feature | escape }}</th><td>{{ block.settings.ours | escape }}</td><td>{{ block.settings.other | escape }}</td></tr>{% endfor %}</tbody></table></div>{% endif %}{% if section.settings.source != blank %}<p class="module-footnote">{{ section.settings.source | escape }}</p>{% endif %}</div></section>
+
+{% endif %}
+{% schema %}
+{
+  "name": "Product comparison",
+  "settings": [
+    {
+      "type": "select",
+      "id": "palette",
+      "label": "Color palette",
+      "options": [
+        {
+          "value": "paper",
+          "label": "Cream"
+        },
+        {
+          "value": "stone",
+          "label": "Soft surface"
+        },
+        {
+          "value": "ink",
+          "label": "Navy"
+        }
+      ],
+      "default": "paper"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "COMPARE THE DETAILS"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Find the right fit for your day."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Introduction"
+    },
+    {
+      "type": "text",
+      "id": "feature_label",
+      "label": "Feature column",
+      "default": "Feature"
+    },
+    {
+      "type": "text",
+      "id": "our_label",
+      "label": "First option",
+      "default": "Our product"
+    },
+    {
+      "type": "text",
+      "id": "other_label",
+      "label": "Second option",
+      "default": "Alternative"
+    },
+    {
+      "type": "text",
+      "id": "source",
+      "label": "Comparison source / date"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "row",
+      "name": "Comparison row",
+      "settings": [
+        {
+          "type": "text",
+          "id": "feature",
+          "label": "Feature"
+        },
+        {
+          "type": "text",
+          "id": "ours",
+          "label": "First option"
+        },
+        {
+          "type": "text",
+          "id": "other",
+          "label": "Second option"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 16,
+  "presets": [
+    {
+      "name": "Product comparison",
+      "blocks": [
+        {
+          "type": "row"
+        },
+        {
+          "type": "row"
+        },
+        {
+          "type": "row"
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}

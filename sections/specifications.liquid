@@ -1,0 +1,124 @@
+{% assign filled = 0 %}{% for block in section.blocks %}{% if block.settings.value != blank %}{% assign filled = filled | plus: 1 %}{% endif %}{% endfor %}{% if filled > 0 or request.design_mode %}
+<section class="nova-module module-{{ section.settings.palette }}" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px"><div class="container"><div class="spec-layout"><div>{% if section.settings.heading != blank %}<div class="module-heading"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h2>{{ section.settings.heading | escape }}</h2><div class="rte module-intro">{{ section.settings.text }}</div></div>{% endif %}</div><dl class="spec-list">{% for block in section.blocks %}{% if block.settings.value != blank %}<div {{ block.shopify_attributes }}><dt>{{ block.settings.label | escape }}</dt><dd>{{ block.settings.value | escape }}</dd></div>{% endif %}{% endfor %}</dl></div></div></section>
+
+{% endif %}
+{% schema %}
+{
+  "name": "Product specifications",
+  "settings": [
+    {
+      "type": "select",
+      "id": "palette",
+      "label": "Color palette",
+      "options": [
+        {
+          "value": "paper",
+          "label": "Cream"
+        },
+        {
+          "value": "stone",
+          "label": "Soft surface"
+        },
+        {
+          "value": "ink",
+          "label": "Navy"
+        }
+      ],
+      "default": "paper"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "THE PRACTICAL DETAILS"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Everything you need to know."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Introduction"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "spec",
+      "name": "Specification",
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Label"
+        },
+        {
+          "type": "text",
+          "id": "value",
+          "label": "Value / dynamic source"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 16,
+  "presets": [
+    {
+      "name": "Product specifications",
+      "blocks": [
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Dimensions"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Materials"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "Compatibility"
+          }
+        },
+        {
+          "type": "spec",
+          "settings": {
+            "label": "In the box"
+          }
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}

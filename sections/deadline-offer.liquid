@@ -1,0 +1,94 @@
+{% assign now_seconds = 'now' | date: '%s' | plus: 0 %}{% assign end_seconds = section.settings.end_at | date: '%s' | plus: 0 %}{% if section.settings.end_at != blank and section.settings.link != blank and end_seconds > now_seconds %}<section class="nova-module module-{{ section.settings.palette }}" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px"><div class="container"><div class="offer-layout" data-offer-deadline="{{ section.settings.end_at | escape }}"><div>{% if section.settings.heading != blank %}<div class="module-heading"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h2>{{ section.settings.heading | escape }}</h2><div class="rte module-intro">{{ section.settings.text }}</div></div>{% endif %}</div><div class="offer-action"><time datetime="{{ section.settings.end_at | escape }}" data-countdown>Offer ends {{ section.settings.end_at | date: '%d %b %Y %H:%M %Z' }}</time><a class="btn" href="{{ section.settings.link }}">{{ section.settings.label | escape }}</a></div></div></div></section>{% elsif request.design_mode %}<div class="empty-module container">Configure a future ISO deadline with timezone and the actual promotion link. Expired offers hide automatically.</div>{% endif %}
+{% schema %}
+{
+  "name": "Scheduled offer",
+  "settings": [
+    {
+      "type": "select",
+      "id": "palette",
+      "label": "Color palette",
+      "options": [
+        {
+          "value": "paper",
+          "label": "Cream"
+        },
+        {
+          "value": "stone",
+          "label": "Soft surface"
+        },
+        {
+          "value": "ink",
+          "label": "Navy"
+        }
+      ],
+      "default": "paper"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "A LITTLE EXTRA"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "An offer worth exploring."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Actual offer terms",
+      "info": "Create the discount in Shopify and disclose exclusions here."
+    },
+    {
+      "type": "text",
+      "id": "end_at",
+      "label": "ISO deadline with timezone",
+      "info": "Example: 2026-12-31T23:59:59+05:30. Set the same deadline for your Shopify discount."
+    },
+    {
+      "type": "url",
+      "id": "link",
+      "label": "Promotion link"
+    },
+    {
+      "type": "text",
+      "id": "label",
+      "label": "Button label",
+      "default": "Explore the offer"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Scheduled offer"
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}

@@ -1,0 +1,8 @@
+<section class="section container"><div class="section-head"><div><span class="eyebrow">FIND YOUR EVERYDAY EDIT</span><h1>Explore the collections.</h1></div></div>{% paginate collections by 12 %}<div class="collections-grid">{% for collection in collections %}<a class="collection-card" href="{{ collection.url }}"><div class="image-wrap">{% if collection.featured_image %}{{ collection.featured_image | image_url: width: 1000 | image_tag: loading: 'lazy' }}{% else %}{{ 'collection-1' | placeholder_svg_tag }}{% endif %}</div><div class="caption"><h3>{{ collection.title | escape }}</h3><span aria-hidden="true">↗</span></div></a>{% else %}<p class="muted">Your collections will appear here.</p>{% endfor %}</div>{% render 'pagination', paginate: paginate %}{% endpaginate %}</section>
+
+{% schema %}
+{
+  "name": "All collections",
+  "settings": []
+}
+{% endschema %}

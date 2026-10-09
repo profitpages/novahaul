@@ -1,0 +1,51 @@
+<nav class="breadcrumbs container" aria-label="Breadcrumb"><a href="{{ routes.root_url }}">Home</a><span aria-hidden="true">/</span><span>{{ collection.title | escape }}</span></nav>
+<header class="collection-heading"><div class="copy"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h1>{{ collection.title | escape }}</h1>{% if collection.description != blank %}<div class="rte" style="margin-top:20px">{{ collection.description }}</div>{% else %}<p>{{ section.settings.description | escape }}</p>{% endif %}</div>{% if collection.image %}{{ collection.image | image_url: width: 1400 | image_tag: loading: 'eager', widths: '500,800,1100,1400', sizes: '(min-width: 750px) 50vw, 100vw' }}{% elsif section.settings.image %}{{ section.settings.image | image_url: width: 1400 | image_tag: loading: 'eager' }}{% else %}<img src="{{ 'nova-workday.jpg' | asset_url }}" alt="Headphones, notebook and laptop arranged on a desk" width="1400" height="1800" loading="eager">{% endif %}</header>
+<section class="container" style="padding-bottom:80px">{% if section.settings.menu.links.size > 0 %}<nav class="category-nav" aria-label="Collection categories">{% for link in section.settings.menu.links %}<a href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>{% endfor %}</nav>{% endif %}
+<form action="{{ collection.url }}" method="get" id="CollectionFilters-{{ section.id }}"><div class="collection-toolbar"><span>{{ collection.products_count }} {% if collection.products_count == 1 %}product{% else %}products{% endif %}</span><div><label class="visually-hidden" for="Sort-{{ section.id }}">Sort products</label>{% assign sort_by = collection.sort_by | default: collection.default_sort_by %}<select id="Sort-{{ section.id }}" name="sort_by" data-sort>{% for option in collection.sort_options %}<option value="{{ option.value }}"{% if option.value == sort_by %} selected{% endif %}>{{ option.name | escape }}</option>{% endfor %}</select><noscript><button type="submit" class="card-action">Sort</button></noscript></div></div>{% if section.settings.show_filters and collection.filters.size > 0 %}{% render 'filters' %}{% endif %}</form>
+<div class="active-filters">{% for filter in collection.filters %}{% for value in filter.active_values %}<a href="{{ value.url_to_remove }}">{{ filter.label | escape }}: {{ value.label | escape }} ×</a>{% endfor %}{% if filter.type == 'price_range' %}{% if filter.min_value.value != nil or filter.max_value.value != nil %}<a href="{{ filter.url_to_remove }}">Price: {{ filter.min_value.value | default: 0 | money }} – {{ filter.max_value.value | default: filter.range_max | money }} ×</a>{% endif %}{% endif %}{% endfor %}</div>
+{% paginate collection.products by section.settings.per_page %}<div class="product-grid">{% for item in collection.products %}{% render 'product-card', card_product: item %}{% else %}<div class="empty" style="grid-column:1/-1"><h2>A little room to explore.</h2><p>No products match your selection.</p><a class="text-link" href="{{ collection.url }}">Clear filters</a></div>{% endfor %}</div>{% render 'pagination', paginate: paginate %}{% endpaginate %}</section>
+
+{% schema %}
+{
+  "name": "Collection",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "THE EVERYDAY EDIT / NOVAHAUL"
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Fallback description",
+      "default": "Purposeful products for more capable days. Explore tech, home and everyday essentials."
+    },
+    {
+      "type": "image_picker",
+      "id": "image",
+      "label": "Fallback collection image"
+    },
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Collection category menu"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_filters",
+      "label": "Show Shopify collection filters",
+      "default": true
+    },
+    {
+      "type": "range",
+      "id": "per_page",
+      "label": "Products per page",
+      "min": 8,
+      "max": 48,
+      "step": 4,
+      "default": 24
+    }
+  ]
+}
+{% endschema %}

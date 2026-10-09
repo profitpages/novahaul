@@ -1,0 +1,8 @@
+<article class="page-narrow"><span class="eyebrow">{{ article.published_at | date: '%B %d, %Y' }}</span><h1>{{ article.title | escape }}</h1>{% if article.image %}{{ article.image | image_url: width: 1600 | image_tag: loading: 'eager' }}{% endif %}<div class="rte" style="margin-top:30px">{{ article.content }}</div><a class="text-link" href="{{ blog.url }}" style="margin-top:40px">Back to the journal</a></article>
+
+{% schema %}
+{
+  "name": "Journal article",
+  "settings": []
+}
+{% endschema %}

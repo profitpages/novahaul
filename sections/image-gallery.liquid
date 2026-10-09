@@ -1,0 +1,122 @@
+{% assign filled = 0 %}{% for block in section.blocks %}{% if block.settings.image != blank %}{% assign filled = filled | plus: 1 %}{% endif %}{% endfor %}{% if filled > 0 or request.design_mode %}
+<section class="nova-module module-{{ section.settings.palette }} nova-extra" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px"><div class="container"><div class="module-heading"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h2>{{ section.settings.heading | escape }}</h2><div class="rte module-intro">{{ section.settings.intro }}</div></div><div data-rail-wrap><div class="rail-toolbar"><p class="product-meta">{{ section.settings.hint | escape }}</p><div class="rail-buttons js-only"><button class="icon-btn" type="button" data-rail-button="-1" aria-label="Previous gallery images">←</button><button class="icon-btn" type="button" data-rail-button="1" aria-label="Next gallery images">→</button></div></div><div class="gallery-rail" data-rail tabindex="0" aria-label="{{ section.settings.heading | escape }}">{% for block in section.blocks %}{% if block.settings.image != blank or request.design_mode %}<figure class="gallery-frame" {{ block.shopify_attributes }}>{% if block.settings.image != blank %}<a class="module-image ratio-landscape" href="{{ block.settings.image | image_url: width: 2400 }}" data-gallery-open aria-label="Enlarge {{ block.settings.caption | default: block.settings.alt | escape }}">{{ block.settings.image | image_url: width: 1100 | image_tag: loading: 'lazy', alt: block.settings.alt }}</a>{% else %}<div class="module-image ratio-landscape">{{ 'lifestyle-1' | placeholder_svg_tag: 'module-placeholder' }}</div>{% endif %}{% if block.settings.caption != blank %}<figcaption>{{ block.settings.caption | escape }}</figcaption>{% endif %}</figure>{% endif %}{% endfor %}</div></div><dialog class="dialog dialog-image extra-gallery-dialog" aria-label="{{ section.settings.heading | escape }}"><div class="dialog-head"><span data-gallery-caption>{{ section.settings.heading | escape }}</span><button type="button" class="icon-btn" data-close aria-label="Close gallery image">{% render 'icon', name: 'close' %}</button></div><div data-gallery-image></div></dialog></div></section>
+{% endif %}
+{% schema %}
+{
+  "name": "Lifestyle image gallery",
+  "settings": [
+    {
+      "type": "select",
+      "id": "palette",
+      "label": "Palette",
+      "options": [
+        {
+          "value": "paper",
+          "label": "Cream"
+        },
+        {
+          "value": "stone",
+          "label": "Soft surface"
+        },
+        {
+          "value": "ink",
+          "label": "Navy"
+        }
+      ],
+      "default": "paper"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "IN EVERYDAY LIFE"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "A closer look at the possibilities."
+    },
+    {
+      "type": "richtext",
+      "id": "intro",
+      "label": "Introduction"
+    },
+    {
+      "type": "text",
+      "id": "hint",
+      "label": "Hint",
+      "default": "Explore the gallery. Select an image for a closer look."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Lifestyle image gallery",
+      "blocks": [
+        {
+          "type": "image"
+        },
+        {
+          "type": "image"
+        },
+        {
+          "type": "image"
+        },
+        {
+          "type": "image"
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "image",
+      "name": "Gallery image",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "alt",
+          "label": "Image description"
+        },
+        {
+          "type": "text",
+          "id": "caption",
+          "label": "Caption"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 16
+}
+{% endschema %}

@@ -1,0 +1,182 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "accordion",
+          "settings": {
+            "heading": "Product details"
+          }
+        },
+        "1": {
+          "type": "accordion",
+          "settings": {
+            "heading": "Shipping and returns"
+          }
+        }
+      },
+      "block_order": [
+        "0",
+        "1"
+      ]
+    },
+    "specifications": {
+      "type": "specifications",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "spec",
+          "settings": {
+            "label": "Dimensions"
+          }
+        },
+        "1": {
+          "type": "spec",
+          "settings": {
+            "label": "Materials"
+          }
+        },
+        "2": {
+          "type": "spec",
+          "settings": {
+            "label": "Compatibility"
+          }
+        },
+        "3": {
+          "type": "spec",
+          "settings": {
+            "label": "In the box"
+          }
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "comparison": {
+      "type": "comparison",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "row",
+          "settings": {}
+        },
+        "1": {
+          "type": "row",
+          "settings": {}
+        },
+        "2": {
+          "type": "row",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "demo": {
+      "type": "video-demo",
+      "settings": {}
+    },
+    "reviews": {
+      "type": "video-reviews",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "review",
+          "settings": {
+            "fallback": "nova-hero"
+          }
+        },
+        "1": {
+          "type": "review",
+          "settings": {
+            "fallback": "nova-remote"
+          }
+        },
+        "2": {
+          "type": "review",
+          "settings": {
+            "fallback": "nova-ritual"
+          }
+        },
+        "3": {
+          "type": "review",
+          "settings": {
+            "fallback": "nova-desk-set"
+          }
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "question",
+          "settings": {
+            "question": "How do I find my size?"
+          }
+        },
+        "1": {
+          "type": "question",
+          "settings": {
+            "question": "How should I care for my products?"
+          }
+        },
+        "2": {
+          "type": "question",
+          "settings": {
+            "question": "What are the delivery options?"
+          }
+        },
+        "3": {
+          "type": "question",
+          "settings": {
+            "question": "How do returns work?"
+          }
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "recommendations": {
+      "type": "product-recommendations",
+      "settings": {}
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "heading": "A better kind of inbox.",
+        "description": "First looks, useful finds and occasional offers."
+      }
+    }
+  },
+  "order": [
+    "main",
+    "specifications",
+    "comparison",
+    "demo",
+    "reviews",
+    "faq",
+    "recommendations",
+    "newsletter"
+  ]
+}

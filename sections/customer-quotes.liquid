@@ -1,0 +1,123 @@
+{% assign populated = 0 %}{% for block in section.blocks %}{% if block.settings.quote != blank %}{% assign populated = populated | plus: 1 %}{% endif %}{% endfor %}{% if populated > 0 or request.design_mode %}
+<section class="nova-module module-{{ section.settings.scheme }} customer-quotes" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px" aria-labelledby="ModuleTitle-{{ section.id }}"><div class="container">{% render 'module-heading', section: section %}
+<div class="quote-grid">{% for block in section.blocks %}{% if block.settings.quote != blank or request.design_mode %}<figure class="quote-card" {{ block.shopify_attributes }}>{% if block.settings.rating > 0 %}<span class="review-stars" aria-label="{{ block.settings.rating }} out of 5 stars">{% for star in (1..block.settings.rating) %}★{% endfor %}</span>{% endif %}<blockquote>{% if block.settings.quote != blank %}{{ block.settings.quote | escape }}{% else %}Add an authentic customer note here.{% endif %}</blockquote>{% if block.settings.name != blank %}<figcaption>{{ block.settings.name | escape }}{% if block.settings.detail != blank %}<small>{{ block.settings.detail | escape }}</small>{% endif %}</figcaption>{% endif %}</figure>{% endif %}{% endfor %}</div></div></section>{% endif %}
+
+{% schema %}
+{
+  "name": "Customer testimonials",
+  "settings": [
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "SHARED & LOVED"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Useful finds, shared."
+    },
+    {
+      "type": "richtext",
+      "id": "intro",
+      "label": "Introduction"
+    },
+    {
+      "type": "select",
+      "id": "scheme",
+      "label": "Palette",
+      "options": [
+        {
+          "value": "paper",
+          "label": "Ivory"
+        },
+        {
+          "value": "stone",
+          "label": "Stone"
+        },
+        {
+          "value": "ink",
+          "label": "Ink"
+        }
+      ],
+      "default": "stone"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top spacing",
+      "min": 24,
+      "max": 120,
+      "step": 8,
+      "unit": "px",
+      "default": 80
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom spacing",
+      "min": 24,
+      "max": 120,
+      "step": 8,
+      "unit": "px",
+      "default": 80
+    }
+  ],
+  "presets": [
+    {
+      "name": "Customer testimonials",
+      "blocks": [
+        {
+          "type": "quote"
+        },
+        {
+          "type": "quote"
+        },
+        {
+          "type": "quote"
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "quote",
+      "name": "Customer note",
+      "settings": [
+        {
+          "type": "textarea",
+          "id": "quote",
+          "label": "Customer quote"
+        },
+        {
+          "type": "text",
+          "id": "name",
+          "label": "Customer name"
+        },
+        {
+          "type": "text",
+          "id": "detail",
+          "label": "Additional detail"
+        },
+        {
+          "type": "range",
+          "id": "rating",
+          "label": "Star rating (0 hides stars)",
+          "min": 0,
+          "max": 5,
+          "step": 1,
+          "default": 0
+        }
+      ]
+    }
+  ],
+  "max_blocks": 9
+}
+{% endschema %}

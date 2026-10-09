@@ -1,0 +1,122 @@
+{% assign filled = 0 %}{% for block in section.blocks %}{% if block.settings.content != blank or block.settings.page != blank %}{% assign filled = filled | plus: 1 %}{% endif %}{% endfor %}{% if filled > 0 or request.design_mode %}
+<section class="nova-module module-{{ section.settings.palette }} nova-extra" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px"><div class="container"><div class="module-heading"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h2>{{ section.settings.heading | escape }}</h2><div class="rte module-intro">{{ section.settings.intro }}</div></div><div data-nova-tabs class="information-tabs"><div class="nova-tablist" role="tablist" data-tablist aria-label="{{ section.settings.heading | escape }}">{% for block in section.blocks %}<button type="button" role="tab" data-tab-button id="InfoTab-{{ section.id }}-{{ block.id }}" aria-controls="InfoPanel-{{ section.id }}-{{ block.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" {{ block.shopify_attributes }}>{{ block.settings.title | escape }}</button>{% endfor %}</div>{% for block in section.blocks %}<div class="nova-tabpanel info-panel" role="tabpanel" tabindex="0" id="InfoPanel-{{ section.id }}-{{ block.id }}" aria-labelledby="InfoTab-{{ section.id }}-{{ block.id }}" data-tab-panel><h3 class="no-js-only">{{ block.settings.title | escape }}</h3><div class="rte">{{ block.settings.page.content | default: block.settings.content }}</div>{% if request.design_mode and block.settings.page == blank and block.settings.content == blank %}<p>Add approved details or select a page for this tab.</p>{% endif %}</div>{% endfor %}</div></div></section>
+{% endif %}
+{% schema %}
+{
+  "name": "Tabbed product details",
+  "settings": [
+    {
+      "type": "select",
+      "id": "palette",
+      "label": "Palette",
+      "options": [
+        {
+          "value": "paper",
+          "label": "Cream"
+        },
+        {
+          "value": "stone",
+          "label": "Soft surface"
+        },
+        {
+          "value": "ink",
+          "label": "Navy"
+        }
+      ],
+      "default": "paper"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "CLEAR FROM EVERY ANGLE"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "The details, in one place."
+    },
+    {
+      "type": "richtext",
+      "id": "intro",
+      "label": "Introduction"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Tabbed product details",
+      "blocks": [
+        {
+          "type": "detail",
+          "settings": {
+            "title": "Using your product"
+          }
+        },
+        {
+          "type": "detail",
+          "settings": {
+            "title": "Care and maintenance"
+          }
+        },
+        {
+          "type": "detail",
+          "settings": {
+            "title": "Delivery and returns"
+          }
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  },
+  "blocks": [
+    {
+      "type": "detail",
+      "name": "Information tab",
+      "settings": [
+        {
+          "type": "text",
+          "id": "title",
+          "label": "Title"
+        },
+        {
+          "type": "richtext",
+          "id": "content",
+          "label": "Content"
+        },
+        {
+          "type": "page",
+          "id": "page",
+          "label": "Page that overrides content"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 8
+}
+{% endschema %}

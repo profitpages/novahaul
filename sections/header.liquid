@@ -1,0 +1,43 @@
+{% if section.settings.announcement != blank %}<div class="announcement">{{ section.settings.announcement | escape }}</div>{% endif %}
+<div class="header-wrap"><header class="header container">
+  <button class="icon-btn menu-trigger js-only" type="button" data-open="MenuDialog" aria-label="Open menu">{% render 'icon', name: 'menu' %}</button>
+  <nav class="nav" aria-label="Main navigation">
+    {% for link in section.settings.menu.links %}<a href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>{% else %}<a href="{{ routes.all_products_collection_url }}">Shop all</a><a href="{{ routes.collections_url }}">Collections</a>{% endfor %}
+  </nav>
+  <a class="wordmark" href="{{ routes.root_url }}" aria-label="{{ settings.brand_name | escape }} home">
+    {% if settings.logo != blank %}{{ settings.logo | image_url: width: 400 | image_tag: width: 200, alt: settings.brand_name }}{% else %}{{ settings.brand_name | escape }}<small>{{ section.settings.tagline | escape }}</small>{% endif %}
+  </a>
+  <div class="header-actions">
+    <a href="{{ routes.search_url }}" class="icon-btn" data-open="SearchDialog" aria-label="Search">{% render 'icon', name: 'search' %}</a>
+    {% if shop.customer_accounts_enabled %}<a class="icon-btn account-link" href="{{ routes.account_url }}" aria-label="Your account">{% render 'icon', name: 'account' %}</a>{% endif %}
+    <a href="{{ routes.cart_url }}" class="icon-btn" data-cart-open aria-label="Shopping cart">{% render 'icon', name: 'bag' %}<span class="bag-count" data-cart-count>{{ cart.item_count }}</span></a>
+  </div>
+</header></div>
+<noscript><nav class="container category-nav" aria-label="Mobile navigation">{% for link in section.settings.menu.links %}<a href="{{ link.url }}">{{ link.title | escape }}</a>{% else %}<a href="{{ routes.all_products_collection_url }}">Shop all</a>{% endfor %}</nav></noscript>
+<dialog id="MenuDialog" class="dialog" aria-labelledby="MenuTitle"><div class="dialog-head"><h2 id="MenuTitle">{{ settings.brand_name | escape }}</h2><button class="icon-btn" data-close type="button" aria-label="Close menu">{% render 'icon', name: 'close' %}</button></div><nav class="menu-links" aria-label="Mobile navigation">{% for link in section.settings.menu.links %}<a href="{{ link.url }}">{{ link.title | escape }}</a>{% else %}<a href="{{ routes.all_products_collection_url }}">Shop all</a><a href="{{ routes.collections_url }}">Collections</a>{% endfor %}</nav></dialog>
+<dialog id="SearchDialog" class="dialog dialog-search" aria-labelledby="SearchTitle"><div class="dialog-head"><h2 id="SearchTitle">Find your next upgrade.</h2><button class="icon-btn" type="button" data-close aria-label="Close search">{% render 'icon', name: 'close' %}</button></div><form action="{{ routes.search_url }}" method="get" role="search"><label for="HeaderSearch" class="visually-hidden">Search the store</label><input id="HeaderSearch" type="search" name="q" placeholder="Search products…" required><input type="hidden" name="options[prefix]" value="last"><button class="btn" type="submit">Search</button></form><p>Find practical products for the way you live.</p></dialog>
+
+{% schema %}
+{
+  "name": "Header",
+  "settings": [
+    {
+      "type": "link_list",
+      "id": "menu",
+      "label": "Navigation menu",
+      "default": "main-menu"
+    },
+    {
+      "type": "text",
+      "id": "tagline",
+      "label": "Wordmark subtitle",
+      "default": "Everyday upgrades"
+    },
+    {
+      "type": "text",
+      "id": "announcement",
+      "label": "Announcement (leave blank to hide)"
+    }
+  ]
+}
+{% endschema %}

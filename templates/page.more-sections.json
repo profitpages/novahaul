@@ -1,0 +1,294 @@
+{
+  "sections": {
+    "product_finder": {
+      "type": "product-finder",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "answer",
+          "settings": {
+            "label": "Focus at my desk"
+          }
+        },
+        "1": {
+          "type": "answer",
+          "settings": {
+            "label": "Comfort on the go"
+          }
+        },
+        "2": {
+          "type": "answer",
+          "settings": {
+            "label": "Refresh my home"
+          }
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "collection_tabs": {
+      "type": "collection-tabs",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "collection",
+          "settings": {
+            "label": "Workday"
+          }
+        },
+        "1": {
+          "type": "collection",
+          "settings": {
+            "label": "Home"
+          }
+        },
+        "2": {
+          "type": "collection",
+          "settings": {
+            "label": "Wellness"
+          }
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "product_hotspots": {
+      "type": "product-hotspots",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "product",
+          "settings": {
+            "x": 25,
+            "y": 40
+          }
+        },
+        "1": {
+          "type": "product",
+          "settings": {
+            "x": 65,
+            "y": 65
+          }
+        }
+      },
+      "block_order": [
+        "0",
+        "1"
+      ]
+    },
+    "information_tabs": {
+      "type": "information-tabs",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "detail",
+          "settings": {
+            "title": "Using your product"
+          }
+        },
+        "1": {
+          "type": "detail",
+          "settings": {
+            "title": "Care and maintenance"
+          }
+        },
+        "2": {
+          "type": "detail",
+          "settings": {
+            "title": "Delivery and returns"
+          }
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "box_contents": {
+      "type": "box-contents",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "item",
+          "settings": {}
+        },
+        "1": {
+          "type": "item",
+          "settings": {}
+        },
+        "2": {
+          "type": "item",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "compatibility_guide": {
+      "type": "compatibility-guide",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "device",
+          "settings": {}
+        },
+        "1": {
+          "type": "device",
+          "settings": {}
+        },
+        "2": {
+          "type": "device",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "shipping_destinations": {
+      "type": "shipping-destinations",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "region",
+          "settings": {}
+        },
+        "1": {
+          "type": "region",
+          "settings": {}
+        },
+        "2": {
+          "type": "region",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "support_hub": {
+      "type": "support-hub",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "channel",
+          "settings": {
+            "title": "Product questions",
+            "icon": "search"
+          }
+        },
+        "1": {
+          "type": "channel",
+          "settings": {
+            "title": "Order support",
+            "icon": "bag"
+          }
+        },
+        "2": {
+          "type": "channel",
+          "settings": {
+            "title": "Talk to our team",
+            "icon": "account"
+          }
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "journal_stories": {
+      "type": "journal-stories",
+      "settings": {}
+    },
+    "image_gallery": {
+      "type": "image-gallery",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "image",
+          "settings": {}
+        },
+        "1": {
+          "type": "image",
+          "settings": {}
+        },
+        "2": {
+          "type": "image",
+          "settings": {}
+        },
+        "3": {
+          "type": "image",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "brand_logos": {
+      "type": "brand-logos",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "logo",
+          "settings": {}
+        },
+        "1": {
+          "type": "logo",
+          "settings": {}
+        },
+        "2": {
+          "type": "logo",
+          "settings": {}
+        },
+        "3": {
+          "type": "logo",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "payment_policies": {
+      "type": "payment-policies",
+      "settings": {}
+    }
+  },
+  "order": [
+    "product_finder",
+    "collection_tabs",
+    "product_hotspots",
+    "information_tabs",
+    "box_contents",
+    "compatibility_guide",
+    "shipping_destinations",
+    "support_hub",
+    "journal_stories",
+    "image_gallery",
+    "brand_logos",
+    "payment_policies"
+  ]
+}

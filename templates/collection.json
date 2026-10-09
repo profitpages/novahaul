@@ -1,0 +1,113 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-collection",
+      "settings": {}
+    },
+    "bundles": {
+      "type": "bundle-products",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "bundle",
+          "settings": {}
+        },
+        "1": {
+          "type": "bundle",
+          "settings": {}
+        },
+        "2": {
+          "type": "bundle",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "how": {
+      "type": "how-it-works",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "step",
+          "settings": {
+            "title": "Find your upgrade",
+            "text": "<p>Explore products built around your everyday needs.</p>"
+          }
+        },
+        "1": {
+          "type": "step",
+          "settings": {
+            "title": "Make it yours",
+            "text": "<p>Check the details and choose the option that fits.</p>"
+          }
+        },
+        "2": {
+          "type": "step",
+          "settings": {
+            "title": "Checkout securely",
+            "text": "<p>Review available delivery and payment options at checkout.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    "faq": {
+      "type": "faq",
+      "settings": {},
+      "blocks": {
+        "0": {
+          "type": "question",
+          "settings": {
+            "question": "How do I find my size?"
+          }
+        },
+        "1": {
+          "type": "question",
+          "settings": {
+            "question": "How should I care for my products?"
+          }
+        },
+        "2": {
+          "type": "question",
+          "settings": {
+            "question": "What are the delivery options?"
+          }
+        },
+        "3": {
+          "type": "question",
+          "settings": {
+            "question": "How do returns work?"
+          }
+        }
+      },
+      "block_order": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ]
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "settings": {
+        "heading": "A better kind of inbox.",
+        "description": "First looks, useful finds and occasional offers."
+      }
+    }
+  },
+  "order": [
+    "main",
+    "bundles",
+    "how",
+    "faq",
+    "newsletter"
+  ]
+}

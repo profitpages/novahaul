@@ -1,0 +1,115 @@
+{% assign filled = 0 %}{% for block in section.blocks %}{% if block.settings.product != blank %}{% assign filled = filled | plus: 1 %}{% endif %}{% endfor %}{% if filled > 0 or request.design_mode %}
+<section class="nova-module module-{{ section.settings.palette }}" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px"><div class="container">{% if section.settings.heading != blank %}<div class="module-heading"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h2>{{ section.settings.heading | escape }}</h2><div class="rte module-intro">{{ section.settings.text }}</div></div>{% endif %}<div class="bundle-grid">{% for block in section.blocks %}{% assign bundle = block.settings.product %}{% if bundle != blank %}<div class="bundle-offer" {{ block.shopify_attributes }}><span class="eyebrow">{{ block.settings.label | escape }}</span>{% render 'product-card', card_product: bundle %}<div class="rte">{{ block.settings.text }}</div></div>{% elsif request.design_mode %}<div class="bundle-offer"><h3>Select a bundle product</h3><p>Use a real Shopify Bundles product or a product sold as a set.</p></div>{% endif %}{% endfor %}</div></div></section>
+
+{% endif %}
+{% schema %}
+{
+  "name": "Bundle product offers",
+  "settings": [
+    {
+      "type": "select",
+      "id": "palette",
+      "label": "Color palette",
+      "options": [
+        {
+          "value": "paper",
+          "label": "Cream"
+        },
+        {
+          "value": "stone",
+          "label": "Soft surface"
+        },
+        {
+          "value": "ink",
+          "label": "Navy"
+        }
+      ],
+      "default": "paper"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "Top spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "Bottom spacing",
+      "min": 0,
+      "max": 120,
+      "step": 4,
+      "unit": "px",
+      "default": 64
+    },
+    {
+      "type": "text",
+      "id": "eyebrow",
+      "label": "Eyebrow",
+      "default": "MAKE IT A SET"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Better together."
+    },
+    {
+      "type": "richtext",
+      "id": "text",
+      "label": "Introduction",
+      "info": "Bundle prices and savings come from the selected product. Create inventory-aware sets in Shopify Bundles."
+    }
+  ],
+  "blocks": [
+    {
+      "type": "bundle",
+      "name": "Bundle product",
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Bundle product"
+        },
+        {
+          "type": "text",
+          "id": "label",
+          "label": "Optional badge"
+        },
+        {
+          "type": "richtext",
+          "id": "text",
+          "label": "What is included"
+        }
+      ]
+    }
+  ],
+  "max_blocks": 16,
+  "presets": [
+    {
+      "name": "Bundle product offers",
+      "blocks": [
+        {
+          "type": "bundle"
+        },
+        {
+          "type": "bundle"
+        },
+        {
+          "type": "bundle"
+        }
+      ]
+    }
+  ],
+  "disabled_on": {
+    "groups": [
+      "header",
+      "footer"
+    ]
+  }
+}
+{% endschema %}

@@ -1,0 +1,112 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "NOVAHAUL",
+    "theme_version": "1.1.0",
+    "theme_author": "NOVAHAUL",
+    "theme_documentation_url": "https://help.shopify.com/en/manual/online-store/themes",
+    "theme_support_url": "https://help.shopify.com/"
+  },
+  {
+    "name": "Brand identity",
+    "settings": [
+      {
+        "type": "text",
+        "id": "brand_name",
+        "label": "Brand name",
+        "default": "NOVAHAUL"
+      },
+      {
+        "type": "image_picker",
+        "id": "logo",
+        "label": "Logo (optional)"
+      },
+      {
+        "type": "image_picker",
+        "id": "favicon",
+        "label": "Favicon"
+      },
+      {
+        "type": "url",
+        "id": "instagram_url",
+        "label": "Instagram URL"
+      },
+      {
+        "type": "url",
+        "id": "pinterest_url",
+        "label": "Pinterest URL"
+      }
+    ]
+  },
+  {
+    "name": "Palette",
+    "settings": [
+      {
+        "type": "color",
+        "id": "color_background",
+        "label": "Background",
+        "default": "#faf8f3"
+      },
+      {
+        "type": "color",
+        "id": "color_text",
+        "label": "Text",
+        "default": "#242455"
+      },
+      {
+        "type": "color",
+        "id": "color_accent",
+        "label": "Accent",
+        "default": "#b3473a"
+      },
+      {
+        "type": "color",
+        "id": "color_surface",
+        "label": "Surface",
+        "default": "#efebe2"
+      },
+      {
+        "type": "color",
+        "id": "color_border",
+        "label": "Border",
+        "default": "#dedbd3"
+      }
+    ]
+  },
+  {
+    "name": "Cart shipping message",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "shipping_progress",
+        "label": "Show free shipping progress",
+        "info": "Enable only after matching your shipping rates. Threshold applies to one currency and destination country.",
+        "default": false
+      },
+      {
+        "type": "number",
+        "id": "shipping_threshold",
+        "label": "Free shipping threshold (whole currency units)",
+        "default": 60
+      },
+      {
+        "type": "text",
+        "id": "shipping_currency",
+        "label": "Currency ISO code",
+        "default": "USD"
+      },
+      {
+        "type": "text",
+        "id": "shipping_country",
+        "label": "Destination country ISO code",
+        "default": "US"
+      },
+      {
+        "type": "text",
+        "id": "shipping_qualified",
+        "label": "Threshold reached message",
+        "default": "Free shipping threshold reached. Eligibility confirmed at checkout."
+      }
+    ]
+  }
+]
