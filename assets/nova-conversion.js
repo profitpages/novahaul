@@ -1,3 +1,4 @@
+var __ppt=function(k,f){var s=window.PPThemeStrings;return(s&&s[k])||f};
 /* Scoped, progressively enhanced conversion modules. No tracking or external scripts. */
 (() => {
   const states = new WeakMap();
@@ -44,7 +45,7 @@
         const hours = Math.floor(difference / 3600000);
         const minutes = Math.floor(difference / 60000) % 60;
         const seconds = Math.floor(difference / 1000) % 60;
-        output.textContent = `Ends in ${hours}h ${String(minutes).padStart(2,'0')}m ${String(seconds).padStart(2,'0')}s`;
+        output.textContent = `${__ppt('ends_in','Ends in')} ${hours}h ${String(minutes).padStart(2,'0')}m ${String(seconds).padStart(2,'0')}s`;
         return true;
       };
       if (!update()) return;
@@ -65,7 +66,7 @@
     saving.hidden = !variant?.onSale;
     saving.textContent = variant?.onSale ? `Save ${variant.savings}` : '';
     const stock = section.querySelector('[data-stock-status]');
-    stock.textContent = !variant ? 'Unavailable combination' : variant.available ? 'Available' : 'Sold out';
+    stock.textContent = !variant ? __ppt('unavailable_combination','Unavailable combination') : variant.available ? __ppt('available','Available') : __ppt('sold_out','Sold out');
     const inventory = section.querySelector('[data-inventory]');
     const show = section.dataset.showInventory === 'true' && variant?.inventoryTracked && variant.inventoryPolicy === 'deny' && variant.inventory > 0 && variant.inventory <= Number(section.dataset.inventoryThreshold);
     inventory.hidden = !show;
@@ -78,7 +79,7 @@
       const remaining = threshold - cart.total_price;
       const currency = typeof cart.currency === 'string' ? cart.currency : cart.currency?.iso_code;
       const money = n => new Intl.NumberFormat(window.Nova?.locale || 'en', {style:'currency',currency:currency || window.Nova?.currency || 'USD'}).format(n / 100);
-      node.querySelector('[data-shipping-message]').textContent = remaining > 0 ? `${money(remaining)} away from the free shipping threshold. Eligibility confirmed at checkout.` : node.dataset.qualified;
+      node.querySelector('[data-shipping-message]').textContent = remaining > 0 ? `${money(remaining)} ${__ppt('free_ship_away','away from the free shipping threshold. Eligibility confirmed at checkout.')}` : node.dataset.qualified;
       node.querySelector('progress').value = Math.min(cart.total_price, threshold);
     });
   });

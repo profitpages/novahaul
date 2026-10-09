@@ -1,3 +1,4 @@
+var __ppt=function(k,f){var s=window.PPThemeStrings;return(s&&s[k])||f};
 /* NOVAHAUL 1.1 — section-scoped tabs, recommendations by routine, and gallery zoom. */
 (() => {
   const ready = new WeakSet();
@@ -64,7 +65,7 @@
     section.querySelectorAll('[data-finder-panel]').forEach(panel => panel.hidden = panel.id !== select.value);
     const label = select.selectedOptions[0]?.textContent;
     const status = section.querySelector('[data-finder-status]');
-    status.textContent = select.value ? `Showing the selected pick for: ${label}` : 'Choose an answer to explore a relevant pick.';
+    status.textContent = select.value ? `${__ppt('finder_showing','Showing the selected pick for:')} ${label}` : __ppt('finder_prompt','Choose an answer to explore a relevant pick.');
   });
   init();
   document.addEventListener('shopify:section:load', event => init(event.target));

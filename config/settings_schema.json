@@ -14,7 +14,7 @@
         "type": "text",
         "id": "brand_name",
         "label": "Brand name",
-        "default": "NOVAHAUL"
+        "info": "Leave blank to use your store name."
       },
       {
         "type": "image_picker",

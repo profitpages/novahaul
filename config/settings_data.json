@@ -1,6 +1,5 @@
 {
   "current": {
-    "brand_name": "NOVAHAUL",
     "color_background": "#faf8f3",
     "color_text": "#242455",
     "color_accent": "#b3473a",
@@ -14,7 +13,6 @@
   },
   "presets": {
     "NOVAHAUL": {
-      "brand_name": "NOVAHAUL",
       "color_background": "#faf8f3",
       "color_text": "#242455",
       "color_accent": "#b3473a",

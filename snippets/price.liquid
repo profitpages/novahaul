@@ -1,2 +1,2 @@
 {% assign price_variant = item.selected_or_first_available_variant %}
-<span class="product-price">{% if item.price_varies %}From {% endif %}{{ item.price | money }}{% unless item.price_varies %}{% if price_variant.compare_at_price > price_variant.price %}<s>{{ price_variant.compare_at_price | money }}</s>{% endif %}{% endunless %}</span>
+<span class="product-price">{% if item.price_varies %}{{ 'theme.from' | t }} {% endif %}{{ item.price | money }}{% unless item.price_varies %}{% if price_variant.compare_at_price > price_variant.price %}<s>{{ price_variant.compare_at_price | money }}</s>{% endif %}{% endunless %}</span>

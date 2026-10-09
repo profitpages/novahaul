@@ -1,4 +1,4 @@
-<div data-recommendations data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&amp;product_id={{ product.id }}&amp;limit=4&amp;intent=related">{% if recommendations.performed and recommendations.products_count > 0 %}<section class="section container"><div class="section-head"><div><span class="eyebrow">PAIR IT WELL</span><h2>{{ section.settings.heading | escape }}</h2></div></div><div class="product-grid">{% for item in recommendations.products %}{% render 'product-card', card_product: item %}{% endfor %}</div></section>{% endif %}</div>
+<div data-recommendations data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&amp;product_id={{ product.id }}&amp;limit=4&amp;intent=related">{% if recommendations.performed and recommendations.products_count > 0 %}<section class="section container"><div class="section-head"><div><span class="eyebrow">{{ 'theme.pair_it_well' | t }}</span><h2>{{ section.settings.heading | escape }}</h2></div></div><div class="product-grid">{% for item in recommendations.products %}{% render 'product-card', card_product: item %}{% endfor %}</div></section>{% endif %}</div>
 
 {% schema %}
 {

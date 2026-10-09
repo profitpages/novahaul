@@ -1,4 +1,4 @@
-{% if section.blocks.size > 0 %}<section class="benefits container" aria-label="Store services">{% for block in section.blocks %}<span {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</span>{% endfor %}</section>{% endif %}
+{% if section.blocks.size > 0 %}<section class="benefits container" aria-label="{{ 'theme.store_services' | t | escape }}">{% for block in section.blocks %}<span {{ block.shopify_attributes }}>{{ block.settings.text | escape }}</span>{% endfor %}</section>{% endif %}
 
 {% schema %}
 {

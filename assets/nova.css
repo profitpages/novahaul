@@ -10,3 +10,6 @@
 
 .gallery-hint{display:none}.product-layout>div{min-width:0}.option-values>div{position:relative}.option-values input{inset:0;width:100%;height:100%;margin:0;z-index:1;cursor:pointer}
 @media(max-width:749px){.product-gallery{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding-bottom:8px}.gallery-item{flex:0 0 100%;scroll-snap-align:start}.gallery-item img,.gallery-item:first-child img{aspect-ratio:3/4}.gallery-hint{display:block;font-size:9px;color:var(--muted);letter-spacing:.06em;margin-top:8px;text-align:center}}
+
+/* Profit Pages: neutral placeholder art wherever an image hasn't been chosen */
+svg.placeholder-art,svg.module-placeholder{display:block;width:100%;height:100%;min-height:220px;background:color-mix(in srgb,currentColor 7%,transparent);fill:color-mix(in srgb,currentColor 35%,transparent);object-fit:cover}
