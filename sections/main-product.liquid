@@ -9,9 +9,9 @@
 {% unless product.has_only_default_variant %}<div class="js-only" data-options>{% for option in product.options_with_values %}<fieldset class="option-group" data-option-position="{{ option.position }}"><legend>{{ option.name | escape }}: <span data-option-name>{{ option.selected_value | escape }}</span></legend><div class="option-values">{% for value in option.values %}<div><input type="radio" id="Option-{{ section.id }}-{{ option.position }}-{{ forloop.index }}" name="option-{{ option.position }}" value="{{ value | escape }}"{% if option.selected_value == value %} checked{% endif %}><label for="Option-{{ section.id }}-{{ option.position }}-{{ forloop.index }}">{{ value | escape }}</label></div>{% endfor %}</div></fieldset>{% endfor %}</div>{% endunless %}
 {% if section.settings.size_page != blank %}<a class="text-link" href="{{ section.settings.size_page.url }}">{{ 'theme.compatibility_guide' | t }}</a>{% endif %}
 {% if section.settings.fit != blank %}<p class="product-meta">{{ section.settings.fit | escape }}</p>{% endif %}
-<div class="purchase-row"><div class="quantity" data-quantity><button type="button" data-quantity-change="-1" aria-label="{{ 'theme.decrease_quantity' | t | escape }}">−</button><label class="visually-hidden" for="Quantity-{{ section.id }}">{{ 'theme.quantity_2' | t }}</label><input id="Quantity-{{ section.id }}" type="number" name="quantity" min="{{ current_variant.quantity_rule.min | default: 1 }}" step="{{ current_variant.quantity_rule.increment | default: 1 }}"{% if current_variant.quantity_rule.max != nil %} max="{{ current_variant.quantity_rule.max }}"{% endif %} value="{{ current_variant.quantity_rule.min | default: 1 }}"><button type="button" data-quantity-change="1" aria-label="{{ 'theme.increase_quantity' | t | escape }}">+</button></div><button class="btn" type="submit" data-add-button{% unless current_variant.available %} disabled{% endunless %}>{% if current_variant.available %}{{ 'theme.add_to_cart' | t }}{% else %}{{ 'theme.sold_out' | t }}{% endif %}</button></div><p class="form-error" role="alert" data-form-error hidden></p>
+{% if section.settings.pp_qb %}<div class="pp-section" data-pp-section="{{ section.id }}">{% render 'pp-quantity-breaks', product: product, variant: current_variant, form_id: product_form_id, heading: section.settings.pp_qb_heading, uid: section.id %}</div>{% endif %}<div class="purchase-row"><div class="quantity" data-quantity><button type="button" data-quantity-change="-1" aria-label="{{ 'theme.decrease_quantity' | t | escape }}">−</button><label class="visually-hidden" for="Quantity-{{ section.id }}">{{ 'theme.quantity_2' | t }}</label><input id="Quantity-{{ section.id }}" type="number" name="quantity" min="{{ current_variant.quantity_rule.min | default: 1 }}" step="{{ current_variant.quantity_rule.increment | default: 1 }}"{% if current_variant.quantity_rule.max != nil %} max="{{ current_variant.quantity_rule.max }}"{% endif %} value="{{ current_variant.quantity_rule.min | default: 1 }}"><button type="button" data-quantity-change="1" aria-label="{{ 'theme.increase_quantity' | t | escape }}">+</button></div><button class="btn" type="submit" data-add-button{% unless current_variant.available %} disabled{% endunless %}>{% if current_variant.available %}{{ 'theme.add_to_cart' | t }}{% else %}{{ 'theme.sold_out' | t }}{% endif %}</button></div><p class="form-error" role="alert" data-form-error hidden></p>
 {% if form.errors %}<div class="form-error" role="alert">{{ form.errors | default_errors }}</div>{% endif %}
-{% if section.settings.express_checkout %}<div class="express-payment">{{ form | payment_button }}</div>{% endif %}{% endform %}
+{% if section.settings.express_checkout %}<div class="express-payment">{{ form | payment_button }}</div>{% endif %}{% endform %}{% if section.settings.pp_bundle %}<div class="pp-section pp-section--bundle" data-pp-section="{{ section.id }}">{% render 'pp-bundle', product: product, variant: current_variant, heading: section.settings.pp_bundle_heading %}</div>{% endif %}
 {% if section.settings.delivery_note != blank %}<p class="delivery-note">{{ section.settings.delivery_note | escape }}{% if shop.shipping_policy.body != blank %} <a href="{{ shop.shipping_policy.url }}">{{ 'theme.delivery_details' | t }}</a>{% endif %}</p>{% endif %}<p class="tax-note">{% if cart.taxes_included %}{{ 'theme.taxes_included' | t }}{% else %}{{ 'theme.taxes_calculated_at_checkout' | t }}{% endif %}{% if shop.shipping_policy.body != blank %} <a href="{{ shop.shipping_policy.url }}">{{ 'theme.shipping' | t }}</a> {{ 'theme.calculated_at_checkout' | t }}{% else %} {{ 'theme.shipping_calculated_at_checkout' | t }}{% endif %}</p>
 <div class="pdp-accordion">{% if product.description != blank %}<details id="ProductDetails-{{ section.id }}"><summary>{{ 'theme.full_product_details' | t }}</summary><div class="rte">{{ product.description }}</div></details>{% endif %}{% for block in section.blocks %}{% case block.type %}{% when 'accordion' %}{% if block.settings.content != blank or block.settings.page != blank %}<details {{ block.shopify_attributes }}{% if forloop.first %} open{% endif %}><summary>{{ block.settings.heading | escape }}</summary><div class="rte">{{ block.settings.page.content | default: block.settings.content }}</div></details>{% endif %}{% when '@app' %}<div class="app-block" {{ block.shopify_attributes }}>{% render block %}</div>{% endcase %}{% endfor %}</div>
 </div></section>
@@ -79,6 +79,36 @@
       "max": 30,
       "step": 1,
       "default": 10
+    },
+    {
+      "type": "header",
+      "content": "Profit Pages add-ons"
+    },
+    {
+      "type": "checkbox",
+      "id": "pp_qb",
+      "label": "Show quantity breaks",
+      "default": true,
+      "info": "The tiers you set up in Profit Pages → Bundle Offers. Hidden on products without a rule."
+    },
+    {
+      "type": "text",
+      "id": "pp_qb_heading",
+      "label": "Quantity breaks heading",
+      "default": "Bundle and save"
+    },
+    {
+      "type": "checkbox",
+      "id": "pp_bundle",
+      "label": "Show bought together",
+      "default": true,
+      "info": "The bundle you set up in Profit Pages → Bundle Offers. Hidden on products without one."
+    },
+    {
+      "type": "text",
+      "id": "pp_bundle_heading",
+      "label": "Bought together heading",
+      "default": "Frequently bought together"
     }
   ],
   "blocks": [

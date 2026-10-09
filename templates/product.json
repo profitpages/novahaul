@@ -167,10 +167,17 @@
         "heading": "A better kind of inbox.",
         "description": "First looks, useful finds and occasional offers."
       }
+    },
+    "pp_reviews": {
+      "type": "pp-reviews",
+      "settings": {
+        "heading": "Customer reviews"
+      }
     }
   },
   "order": [
     "main",
+    "pp_reviews",
     "specifications",
     "comparison",
     "demo",

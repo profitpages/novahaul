@@ -12,7 +12,10 @@
       "add_to_cart": "Add to cart",
       "sold_out": "Sold out",
       "unavailable": "Unavailable"
-    }
+    },
+    "rating": "{{ rating }} out of {{ max }} stars",
+    "choose_options_for": "Choose options for {{ title }}",
+    "add_title": "Add {{ title }} to cart"
   },
   "theme": {
     "choose_two_images_of_the_same_subject_to": "Choose two images of the same subject to show a comparison.",
@@ -210,5 +213,33 @@
     "free_ship_away": "away from the free shipping threshold. Eligibility confirmed at checkout.",
     "ends_in": "Ends in",
     "finder_showing": "Showing the selected pick for:"
+  },
+  "addons": {
+    "qb_heading": "Bundle and save",
+    "qb_each": "{{ price }} each",
+    "bundle_kicker": "Frequently bought together",
+    "bundle_this": "This item",
+    "bundle_save": "Save {{ amount }}",
+    "bundle_total": "Bundle total",
+    "bundle_add": "Add the bundle to cart",
+    "choose_options_for": "Choose options for {{ title }}",
+    "add_title": "Add {{ title }}",
+    "reviews_more": "More reviews",
+    "reviews_empty_editor": "Reviews you import in Profit Pages show here.",
+    "reward_ship_html": "You're <strong>{{ amount }}</strong> away from free shipping.",
+    "reward_percent_html": "You're <strong>{{ amount }}</strong> away from {{ percent }}% off.",
+    "reward_gift_html": "You're <strong>{{ amount }}</strong> away from a free gift.",
+    "reward_all": "You've unlocked every reward.",
+    "reward_ship_short": "Free shipping",
+    "reward_percent_short": "{{ percent }}% off",
+    "reward_gift_short": "Free gift",
+    "timer_default": "Your cart is reserved for {{ time }}",
+    "upsells_heading": "Customers also add",
+    "payment_methods": "Payment methods we accept",
+    "qb_save": "Save {{ amount }}"
+  },
+  "cart": {
+    "free_shipping_remaining_html": "You're <strong>{{ amount }}</strong> away from free shipping.",
+    "free_shipping_progress": "Free shipping progress"
   }
 }

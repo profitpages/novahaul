@@ -98,4 +98,14 @@ var __ppt=function(k,f){var s=window.PPThemeStrings;return(s&&s[k])||f};
     });
   };
   initRecommendations();document.addEventListener('shopify:section:load',initRecommendations);
+
+/* ---------- Profit Pages add-ons (assets/pp-addons.js) ---------- */
+const ppBaseRender=renderCart;
+renderCart=function(cart){ppBaseRender(cart);ppExtras();};
+async function ppExtras(){const top=document.querySelector('[data-pp-cart-top]'),bottom=document.querySelector('[data-pp-cart-bottom]');if(!top&&!bottom)return;try{const r=await fetch(root+'?sections=pp-cart-extras',{headers:{Accept:'application/json'}});if(!r.ok)return;const html=(await r.json())['pp-cart-extras']||'';const doc=new DOMParser().parseFromString(html,'text/html');[['top',top],['bottom',bottom]].forEach(([p,el])=>{if(!el)return;const src=doc.querySelector('[data-pp-part="'+p+'"]');el.innerHTML=src?src.innerHTML.trim():'';});const own=document.querySelector('#CartDialog .shipping-progress');if(own&&top)own.hidden=top.innerHTML.trim()!=='';}catch(e){}}
+document.addEventListener('pp:cart-updated',()=>{loadCart().catch(()=>{});});
+document.addEventListener('pp:added',()=>{openDialog('CartDialog');});
+document.addEventListener('pp:error',e=>{cartError((e.detail&&e.detail.message)||'');openDialog('CartDialog');});
+document.addEventListener('change',e=>{const t=e.target.closest('[data-pp-qb-tier]');if(!t)return;const form=document.getElementById(t.closest('[data-pp-qb]')?.dataset.form||'');const q=form&&form.querySelector('[name="quantity"]');if(q)q.value=t.value;});
+document.addEventListener('change',e=>{const scope=e.target.closest('[data-product-section]');if(!scope||e.target.closest('[data-pp-qb],[data-pp-bundle]'))return;setTimeout(async()=>{const slot=scope.querySelector('[data-pp-section]');const id=scope.querySelector('form [name="id"]')?.value;if(!slot||!id||slot.dataset.ppVariant===id)return;slot.dataset.ppVariant=id;const tier=scope.querySelector('[data-pp-qb-tier]:checked')?.value;try{const r=await fetch(location.pathname+'?variant='+id+'&section_id='+slot.dataset.ppSection);if(!r.ok)return;const doc=new DOMParser().parseFromString(await r.text(),'text/html');['[data-pp-qb]','[data-pp-bundle]'].forEach(sel=>{const a=doc.querySelector(sel),b=scope.querySelector(sel);if(a&&b)b.innerHTML=a.innerHTML;});if(tier){const t=scope.querySelector('[data-pp-qb-tier][value="'+tier+'"]');if(t)t.checked=true;}}catch(err){}},0);});
 })();

@@ -20,6 +20,7 @@
   {{ 'nova-sections.css' | asset_url | stylesheet_tag }}
   {{ 'nova-conversion.css' | asset_url | stylesheet_tag }}
   {{ 'nova-extra.css' | asset_url | stylesheet_tag }}
+  {{ 'section-addons.css' | asset_url | stylesheet_tag }}
   {% style %}:root{--paper:{{ settings.color_background }};--ink:{{ settings.color_text }};--accent:{{ settings.color_accent }};--soft:{{ settings.color_surface }};--line:{{ settings.color_border }};}{% endstyle %}
   <script>document.documentElement.classList.replace('no-js','js');window.Nova={root:{{ routes.root_url | json }},currency:{{ cart.currency.iso_code | json }},locale:{{ request.locale.iso_code | json }}};</script>
   <script>window.PPThemeStrings={"add_to_cart":{{ 'theme_js.add_to_cart' | t | json }},"added":{{ 'theme_js.added' | t | json }},"cart_updated":{{ 'theme_js.cart_updated' | t | json }},"increase":{{ 'theme_js.increase' | t | json }},"item_removed":{{ 'theme_js.item_removed' | t | json }},"try_again":{{ 'theme_js.try_again' | t | json }},"product_detail":{{ 'theme_js.product_detail' | t | json }},"remove":{{ 'theme_js.remove' | t | json }},"sold_out":{{ 'theme_js.sold_out' | t | json }},"option_sold_out":{{ 'theme_js.option_sold_out' | t | json }},"unavailable":{{ 'theme_js.unavailable' | t | json }},"view_cart":{{ 'theme_js.view_cart' | t | json }},"cart_empty":{{ 'theme_js.cart_empty' | t | json }},"available":{{ 'theme_js.available' | t | json }},"unavailable_combination":{{ 'theme_js.unavailable_combination' | t | json }},"finder_prompt":{{ 'theme_js.finder_prompt' | t | json }},"free_ship_away":{{ 'theme_js.free_ship_away' | t | json }},"ends_in":{{ 'theme_js.ends_in' | t | json }},"finder_showing":{{ 'theme_js.finder_showing' | t | json }}};</script>
@@ -27,6 +28,7 @@
   <script src="{{ 'nova-sections.js' | asset_url }}" defer="defer"></script>
   <script src="{{ 'nova-conversion.js' | asset_url }}" defer="defer"></script>
   <script src="{{ 'nova-extra.js' | asset_url }}" defer="defer"></script>
+  <script src="{{ 'pp-addons.js' | asset_url }}" defer="defer"></script>
 </head>
 <body>
   <a class="skip" href="#MainContent">{{ 'theme.skip_to_content' | t }}</a>

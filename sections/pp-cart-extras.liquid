@@ -1,0 +1,11 @@
+{%- comment -%}
+  Profit Pages cart rewards and upsells for NOVAHAUL's JS-rendered cart drawer. Not added to any template:
+  assets/nova.js fetches it with ?sections=pp-cart-extras after each cart change and fills [data-pp-cart-top] /
+  [data-pp-cart-bottom] in the drawer.
+{%- endcomment -%}
+<div data-pp-part="top">{%- render 'pp-cart-upsells', part: 'top' -%}</div>
+<div data-pp-part="bottom">{%- render 'pp-cart-upsells', part: 'bottom' -%}</div>
+
+{% schema %}
+{ "name": "Cart add-ons", "tag": "div", "settings": [] }
+{% endschema %}
