@@ -10,7 +10,7 @@
   <div class="header-actions">
     <a href="{{ routes.search_url }}" class="icon-btn" data-open="SearchDialog" aria-label="{{ 'theme.search' | t | escape }}">{% render 'icon', name: 'search' %}</a>
     {% if shop.customer_accounts_enabled %}<a class="icon-btn account-link" href="{{ routes.account_url }}" aria-label="{{ 'theme.your_account' | t | escape }}">{% render 'icon', name: 'account' %}</a>{% endif %}
-    <a href="{{ routes.cart_url }}" class="icon-btn" data-cart-open aria-label="{{ 'theme.shopping_cart' | t | escape }}">{% render 'icon', name: 'bag' %}<span class="bag-count" data-cart-count>{{ cart.item_count }}</span></a>
+    <a href="{{ routes.cart_url }}" class="icon-btn" data-cart-icon data-cart-open aria-label="{{ 'theme.shopping_cart' | t | escape }}">{% render 'icon', name: 'bag' %}<span class="bag-count" data-cart-count>{{ cart.item_count }}</span></a>
   </div>
 </header></div>
 <noscript><nav class="container category-nav" aria-label="{{ 'theme.mobile_navigation' | t | escape }}">{% for link in section.settings.menu.links %}<a href="{{ link.url }}">{{ link.title | escape }}</a>{% else %}<a href="{{ routes.all_products_collection_url }}">{{ 'theme.shop_all' | t }}</a>{% endfor %}</nav></noscript>

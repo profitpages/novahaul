@@ -191,7 +191,8 @@
     "away_from_the_free_shipping_threshold_el": "away from the free shipping threshold. Eligibility confirmed at checkout.",
     "free_shipping_threshold_progress": "Free shipping threshold progress",
     "page_2": "— Page",
-    "skip_to_content": "Skip to content"
+    "skip_to_content": "Skip to content",
+    "featured_choose_product": "Choose a product to feature."
   },
   "theme_js": {
     "add_to_cart": "Add to cart",
