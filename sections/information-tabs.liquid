@@ -3,24 +3,24 @@
 {% endif %}
 {% schema %}
 {
-  "name": "Tabbed product details",
+  "name": "t:sections.information-tabs.name",
   "settings": [
     {
       "type": "select",
       "id": "palette",
-      "label": "Palette",
+      "label": "t:sections.information-tabs.settings.palette.label",
       "options": [
         {
           "value": "paper",
-          "label": "Cream"
+          "label": "t:sections.information-tabs.settings.palette.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Soft surface"
+          "label": "t:sections.information-tabs.settings.palette.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Navy"
+          "label": "t:sections.information-tabs.settings.palette.options__3.label"
         }
       ],
       "default": "paper"
@@ -28,7 +28,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.information-tabs.settings.padding_top.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -38,7 +38,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.information-tabs.settings.padding_bottom.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -48,24 +48,24 @@
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.information-tabs.settings.eyebrow.label",
       "default": "CLEAR FROM EVERY ANGLE"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.information-tabs.settings.heading.label",
       "default": "The details, in one place."
     },
     {
       "type": "richtext",
       "id": "intro",
-      "label": "Introduction"
+      "label": "t:sections.information-tabs.settings.intro.label"
     }
   ],
   "presets": [
     {
-      "name": "Tabbed product details",
+      "name": "t:sections.information-tabs.presets.presets__1.name",
       "blocks": [
         {
           "type": "detail",
@@ -97,22 +97,22 @@
   "blocks": [
     {
       "type": "detail",
-      "name": "Information tab",
+      "name": "t:sections.information-tabs.blocks.detail.name",
       "settings": [
         {
           "type": "text",
           "id": "title",
-          "label": "Title"
+          "label": "t:sections.information-tabs.blocks.detail.settings.title.label"
         },
         {
           "type": "richtext",
           "id": "content",
-          "label": "Content"
+          "label": "t:sections.information-tabs.blocks.detail.settings.content.label"
         },
         {
           "type": "page",
           "id": "page",
-          "label": "Page that overrides content"
+          "label": "t:sections.information-tabs.blocks.detail.settings.page.label"
         }
       ]
     }

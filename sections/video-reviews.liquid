@@ -11,41 +11,41 @@
 
 {% schema %}
 {
-  "name": "Portrait video reviews",
+  "name": "t:sections.video-reviews.name",
   "settings": [
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.video-reviews.settings.eyebrow.label",
       "default": "In the everyday"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.video-reviews.settings.heading.label",
       "default": "Shared in everyday life."
     },
     {
       "type": "richtext",
       "id": "intro",
-      "label": "Introduction"
+      "label": "t:sections.video-reviews.settings.intro.label"
     },
     {
       "type": "select",
       "id": "scheme",
-      "label": "Palette",
+      "label": "t:sections.video-reviews.settings.scheme.label",
       "options": [
         {
           "value": "paper",
-          "label": "Ivory"
+          "label": "t:sections.video-reviews.settings.scheme.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Stone"
+          "label": "t:sections.video-reviews.settings.scheme.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Ink"
+          "label": "t:sections.video-reviews.settings.scheme.options__3.label"
         }
       ],
       "default": "paper"
@@ -53,7 +53,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.video-reviews.settings.padding_top.label",
       "min": 24,
       "max": 120,
       "step": 8,
@@ -63,7 +63,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.video-reviews.settings.padding_bottom.label",
       "min": 24,
       "max": 120,
       "step": 8,
@@ -73,13 +73,13 @@
     {
       "type": "text",
       "id": "hint",
-      "label": "Rail caption",
+      "label": "t:sections.video-reviews.settings.hint.label",
       "default": "Real experiences. Useful finds."
     }
   ],
   "presets": [
     {
-      "name": "Portrait video reviews",
+      "name": "t:sections.video-reviews.presets.presets__1.name",
       "blocks": [
         {
           "type": "review",
@@ -117,38 +117,38 @@
   "blocks": [
     {
       "type": "review",
-      "name": "Video review",
+      "name": "t:sections.video-reviews.blocks.review.name",
       "settings": [
         {
           "type": "video",
           "id": "video",
-          "label": "Customer video"
+          "label": "t:sections.video-reviews.blocks.review.settings.video.label"
         },
         {
           "type": "image_picker",
           "id": "poster",
-          "label": "Cover image (optional)"
+          "label": "t:sections.video-reviews.blocks.review.settings.poster.label"
         },
         {
           "type": "select",
           "id": "fallback",
-          "label": "Editor placeholder",
+          "label": "t:sections.video-reviews.blocks.review.settings.fallback.label",
           "options": [
             {
               "value": "nova-hero",
-              "label": "Shopping essentials"
+              "label": "t:sections.video-reviews.blocks.review.settings.fallback.options__1.label"
             },
             {
               "value": "nova-remote",
-              "label": "Workspace"
+              "label": "t:sections.video-reviews.blocks.review.settings.fallback.options__2.label"
             },
             {
               "value": "nova-ritual",
-              "label": "Wellness"
+              "label": "t:sections.video-reviews.blocks.review.settings.fallback.options__3.label"
             },
             {
               "value": "nova-desk-set",
-              "label": "Everyday"
+              "label": "t:sections.video-reviews.blocks.review.settings.fallback.options__4.label"
             }
           ],
           "default": "nova-hero"
@@ -156,22 +156,22 @@
         {
           "type": "text",
           "id": "title",
-          "label": "Accessible video title"
+          "label": "t:sections.video-reviews.blocks.review.settings.title.label"
         },
         {
           "type": "text",
           "id": "name",
-          "label": "Customer or creator name"
+          "label": "t:sections.video-reviews.blocks.review.settings.name.label"
         },
         {
           "type": "textarea",
           "id": "quote",
-          "label": "Customer quote"
+          "label": "t:sections.video-reviews.blocks.review.settings.quote.label"
         },
         {
           "type": "range",
           "id": "rating",
-          "label": "Star rating (0 hides stars)",
+          "label": "t:sections.video-reviews.blocks.review.settings.rating.label",
           "min": 0,
           "max": 5,
           "step": 1,
@@ -180,17 +180,17 @@
         {
           "type": "product",
           "id": "product",
-          "label": "Featured product"
+          "label": "t:sections.video-reviews.blocks.review.settings.product.label"
         },
         {
           "type": "url",
           "id": "captions",
-          "label": "Caption file URL (.vtt)"
+          "label": "t:sections.video-reviews.blocks.review.settings.captions.label"
         },
         {
           "type": "richtext",
           "id": "transcript",
-          "label": "Video transcript"
+          "label": "t:sections.video-reviews.blocks.review.settings.transcript.label"
         }
       ]
     }

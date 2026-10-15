@@ -3,24 +3,24 @@
 {% endif %}
 {% schema %}
 {
-  "name": "Journal stories",
+  "name": "t:sections.journal-stories.name",
   "settings": [
     {
       "type": "select",
       "id": "palette",
-      "label": "Palette",
+      "label": "t:sections.journal-stories.settings.palette.label",
       "options": [
         {
           "value": "paper",
-          "label": "Cream"
+          "label": "t:sections.journal-stories.settings.palette.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Soft surface"
+          "label": "t:sections.journal-stories.settings.palette.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Navy"
+          "label": "t:sections.journal-stories.settings.palette.options__3.label"
         }
       ],
       "default": "paper"
@@ -28,7 +28,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.journal-stories.settings.padding_top.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -38,7 +38,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.journal-stories.settings.padding_bottom.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -48,29 +48,29 @@
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.journal-stories.settings.eyebrow.label",
       "default": "THE EVERYDAY JOURNAL"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.journal-stories.settings.heading.label",
       "default": "Useful ideas for the way you live."
     },
     {
       "type": "richtext",
       "id": "intro",
-      "label": "Introduction"
+      "label": "t:sections.journal-stories.settings.intro.label"
     },
     {
       "type": "blog",
       "id": "blog",
-      "label": "Blog"
+      "label": "t:sections.journal-stories.settings.blog.label"
     },
     {
       "type": "range",
       "id": "limit",
-      "label": "Articles",
+      "label": "t:sections.journal-stories.settings.limit.label",
       "min": 2,
       "max": 4,
       "step": 1,
@@ -79,13 +79,13 @@
     {
       "type": "text",
       "id": "label",
-      "label": "Article link label",
+      "label": "t:sections.journal-stories.settings.label.label",
       "default": "Read the story"
     }
   ],
   "presets": [
     {
-      "name": "Journal stories"
+      "name": "t:sections.journal-stories.presets.presets__1.name"
     }
   ],
   "disabled_on": {

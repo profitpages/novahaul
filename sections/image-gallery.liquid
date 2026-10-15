@@ -3,24 +3,24 @@
 {% endif %}
 {% schema %}
 {
-  "name": "Lifestyle image gallery",
+  "name": "t:sections.image-gallery.name",
   "settings": [
     {
       "type": "select",
       "id": "palette",
-      "label": "Palette",
+      "label": "t:sections.image-gallery.settings.palette.label",
       "options": [
         {
           "value": "paper",
-          "label": "Cream"
+          "label": "t:sections.image-gallery.settings.palette.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Soft surface"
+          "label": "t:sections.image-gallery.settings.palette.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Navy"
+          "label": "t:sections.image-gallery.settings.palette.options__3.label"
         }
       ],
       "default": "paper"
@@ -28,7 +28,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.image-gallery.settings.padding_top.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -38,7 +38,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.image-gallery.settings.padding_bottom.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -48,30 +48,30 @@
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.image-gallery.settings.eyebrow.label",
       "default": "IN EVERYDAY LIFE"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.image-gallery.settings.heading.label",
       "default": "A closer look at the possibilities."
     },
     {
       "type": "richtext",
       "id": "intro",
-      "label": "Introduction"
+      "label": "t:sections.image-gallery.settings.intro.label"
     },
     {
       "type": "text",
       "id": "hint",
-      "label": "Hint",
+      "label": "t:sections.image-gallery.settings.hint.label",
       "default": "Explore the gallery. Select an image for a closer look."
     }
   ],
   "presets": [
     {
-      "name": "Lifestyle image gallery",
+      "name": "t:sections.image-gallery.presets.presets__1.name",
       "blocks": [
         {
           "type": "image"
@@ -97,22 +97,22 @@
   "blocks": [
     {
       "type": "image",
-      "name": "Gallery image",
+      "name": "t:sections.image-gallery.blocks.image.name",
       "settings": [
         {
           "type": "image_picker",
           "id": "image",
-          "label": "Image"
+          "label": "t:sections.image-gallery.blocks.image.settings.image.label"
         },
         {
           "type": "text",
           "id": "alt",
-          "label": "Image description"
+          "label": "t:sections.image-gallery.blocks.image.settings.alt.label"
         },
         {
           "type": "text",
           "id": "caption",
-          "label": "Caption"
+          "label": "t:sections.image-gallery.blocks.image.settings.caption.label"
         }
       ]
     }

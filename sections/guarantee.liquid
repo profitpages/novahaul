@@ -4,24 +4,24 @@
 {% endif %}
 {% schema %}
 {
-  "name": "Guarantee and support",
+  "name": "t:sections.guarantee.name",
   "settings": [
     {
       "type": "select",
       "id": "palette",
-      "label": "Color palette",
+      "label": "t:sections.guarantee.settings.palette.label",
       "options": [
         {
           "value": "paper",
-          "label": "Cream"
+          "label": "t:sections.guarantee.settings.palette.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Soft surface"
+          "label": "t:sections.guarantee.settings.palette.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Navy"
+          "label": "t:sections.guarantee.settings.palette.options__3.label"
         }
       ],
       "default": "paper"
@@ -29,7 +29,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.guarantee.settings.padding_top.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -39,7 +39,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.guarantee.settings.padding_bottom.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -49,35 +49,35 @@
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.guarantee.settings.eyebrow.label",
       "default": "SHOP WITH CLARITY"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.guarantee.settings.heading.label",
       "default": "Support you can count on."
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Approved guarantee terms"
+      "label": "t:sections.guarantee.settings.text.label"
     },
     {
       "type": "page",
       "id": "page",
-      "label": "Full terms page"
+      "label": "t:sections.guarantee.settings.page.label"
     },
     {
       "type": "text",
       "id": "label",
-      "label": "Link label",
+      "label": "t:sections.guarantee.settings.label.label",
       "default": "Read the full terms"
     }
   ],
   "presets": [
     {
-      "name": "Guarantee and support"
+      "name": "t:sections.guarantee.presets.presets__1.name"
     }
   ],
   "disabled_on": {

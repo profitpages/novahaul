@@ -1,62 +1,62 @@
 <section class="nova-hero container"><div class="nova-hero-box"><div class="nova-hero-copy"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h1>{{ section.settings.heading | escape }}</h1><div class="rte">{{ section.settings.text }}</div><div class="hero-actions"><a class="btn" href="{{ section.settings.link | default: routes.all_products_collection_url }}">{{ section.settings.label | escape }} {% render 'icon', name: 'arrow' %}</a><a class="btn btn-outline" href="{{ section.settings.secondary_link | default: routes.collections_url }}">{{ section.settings.secondary_label | escape }}</a></div>{% if section.settings.note != blank %}<p class="hero-small">{{ section.settings.note | escape }}</p>{% endif %}</div><div class="nova-hero-image">{% if section.settings.image %}{{ section.settings.image | image_url: width: 1400 | image_tag: loading: 'eager', fetchpriority: 'high', widths: '400,700,1000,1400', sizes: '(min-width: 750px) 50vw, 100vw' }}{% else %}{{ 'lifestyle-1' | placeholder_svg_tag: 'placeholder-art' }}{% endif %}<span class="hero-stamp">{{ 'theme.the_everyday_edit' | t }} <span>{{ 'theme.useful_feels_good' | t }}</span></span></div></div></section>
 {% schema %}
 {
-  "name": "Everyday upgrades hero",
+  "name": "t:sections.hero.name",
   "settings": [
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.hero.settings.eyebrow.label",
       "default": "SMALL UPGRADES. BETTER DAYS."
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.hero.settings.heading.label",
       "default": "Thoughtful finds for the way you live now."
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Text",
+      "label": "t:sections.hero.settings.text.label",
       "default": "<p>A little more ease. A little more possibility. Discover practical essentials for your daily routine.</p>"
     },
     {
       "type": "image_picker",
       "id": "image",
-      "label": "Hero image"
+      "label": "t:sections.hero.settings.image.label"
     },
     {
       "type": "url",
       "id": "link",
-      "label": "Primary link"
+      "label": "t:sections.hero.settings.link.label"
     },
     {
       "type": "text",
       "id": "label",
-      "label": "Primary label",
+      "label": "t:sections.hero.settings.label.label",
       "default": "Explore the essentials"
     },
     {
       "type": "url",
       "id": "secondary_link",
-      "label": "Secondary link"
+      "label": "t:sections.hero.settings.secondary_link.label"
     },
     {
       "type": "text",
       "id": "secondary_label",
-      "label": "Secondary label",
+      "label": "t:sections.hero.settings.secondary_label.label",
       "default": "Shop by need"
     },
     {
       "type": "text",
       "id": "note",
-      "label": "Optional verified service note"
+      "label": "t:sections.hero.settings.note.label"
     }
   ],
   "presets": [
     {
-      "name": "Everyday upgrades hero"
+      "name": "t:sections.hero.presets.presets__1.name"
     }
   ],
   "disabled_on": {

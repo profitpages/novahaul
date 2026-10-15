@@ -1,24 +1,24 @@
 <section class="nova-module module-{{ section.settings.palette }}" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px"><div class="container">{% if section.settings.heading != blank %}<div class="module-heading"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h2>{{ section.settings.heading | escape }}</h2><div class="rte module-intro">{{ section.settings.text }}</div></div>{% endif %}<ol class="steps-grid">{% for block in section.blocks %}<li {{ block.shopify_attributes }}><span class="step-number">0{{ forloop.index }}</span>{% if block.settings.image %}<div class="module-image ratio-landscape">{{ block.settings.image | image_url: width: 700 | image_tag: loading: 'lazy' }}</div>{% endif %}<h3>{{ block.settings.title | escape }}</h3><div class="rte">{{ block.settings.text }}</div></li>{% endfor %}</ol></div></section>
 {% schema %}
 {
-  "name": "How it works",
+  "name": "t:sections.how-it-works.name",
   "settings": [
     {
       "type": "select",
       "id": "palette",
-      "label": "Color palette",
+      "label": "t:sections.how-it-works.settings.palette.label",
       "options": [
         {
           "value": "paper",
-          "label": "Cream"
+          "label": "t:sections.how-it-works.settings.palette.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Soft surface"
+          "label": "t:sections.how-it-works.settings.palette.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Navy"
+          "label": "t:sections.how-it-works.settings.palette.options__3.label"
         }
       ],
       "default": "paper"
@@ -26,7 +26,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.how-it-works.settings.padding_top.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -36,7 +36,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.how-it-works.settings.padding_bottom.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -46,40 +46,40 @@
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.how-it-works.settings.eyebrow.label",
       "default": "EASY FROM START TO FINISH"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.how-it-works.settings.heading.label",
       "default": "A smoother way to shop."
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Introduction"
+      "label": "t:sections.how-it-works.settings.text.label"
     }
   ],
   "blocks": [
     {
       "type": "step",
-      "name": "Step",
+      "name": "t:sections.how-it-works.blocks.step.name",
       "settings": [
         {
           "type": "image_picker",
           "id": "image",
-          "label": "Image"
+          "label": "t:sections.how-it-works.blocks.step.settings.image.label"
         },
         {
           "type": "text",
           "id": "title",
-          "label": "Title"
+          "label": "t:sections.how-it-works.blocks.step.settings.title.label"
         },
         {
           "type": "richtext",
           "id": "text",
-          "label": "Instructions"
+          "label": "t:sections.how-it-works.blocks.step.settings.text.label"
         }
       ]
     }
@@ -87,7 +87,7 @@
   "max_blocks": 16,
   "presets": [
     {
-      "name": "How it works",
+      "name": "t:sections.how-it-works.presets.presets__1.name",
       "blocks": [
         {
           "type": "step",

@@ -5,7 +5,9 @@
     },
     "search": {
       "title": "Search"
-    }
+    },
+    "image_placeholder": "Image placeholder",
+    "product_details": "Product details"
   },
   "products": {
     "product": {
@@ -213,7 +215,8 @@
     "finder_prompt": "Choose an answer to explore a relevant pick.",
     "free_ship_away": "away from the free shipping threshold. Eligibility confirmed at checkout.",
     "ends_in": "Ends in",
-    "finder_showing": "Showing the selected pick for:"
+    "finder_showing": "Showing the selected pick for:",
+    "adding": "Adding…"
   },
   "addons": {
     "qb_heading": "Bundle and save",
@@ -242,5 +245,14 @@
   "cart": {
     "free_shipping_remaining_html": "You're <strong>{{ amount }}</strong> away from free shipping.",
     "free_shipping_progress": "Free shipping progress"
+  },
+  "gift_card": {
+    "headline": "A gift for you",
+    "label": "Gift card",
+    "code": "Use this code at checkout:",
+    "inactive": "This gift card is no longer active.",
+    "expiry_prefix": "Expires",
+    "shop": "Explore the store",
+    "apple_wallet": "Add to Apple Wallet"
   }
 }

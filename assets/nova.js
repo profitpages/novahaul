@@ -32,7 +32,7 @@ var __ppt=function(k,f){var s=window.PPThemeStrings;return(s&&s[k])||f};
       const qty=document.createElement('div');qty.className='quantity';
       [-1,1].forEach((delta,index)=>{const button=text('button',delta<0?'−':'+');button.type='button';button.dataset.cartKey=item.key;button.dataset.cartQuantity=item.quantity+delta;button.setAttribute('aria-label',`${delta<0?'Decrease':__ppt('increase','Increase')} ${item.product_title} quantity`);if(index===1)qty.append(text('span',String(item.quantity)));qty.append(button);});
       details.append(qty);
-      const remove=text('button',__ppt('remove','Remove'),'drawer-remove');remove.type='button';remove.dataset.cartKey=item.key;remove.dataset.cartQuantity='0';remove.setAttribute('aria-label',`Remove ${item.product_title}`);details.append(remove);row.append(details);list.append(row);
+      const remove=text('button',__ppt('remove','Remove'),'drawer-remove');remove.type='button';remove.dataset.cartKey=item.key;remove.dataset.cartQuantity='0';remove.setAttribute('aria-label',`${__ppt('remove','Remove')}: ${item.product_title}`);details.append(remove);row.append(details);list.append(row);
     });
     body.append(list);setCount(cart.item_count);
     dialog.querySelector('[data-cart-subtotal]').textContent=money(cart.total_price);
@@ -63,7 +63,7 @@ var __ppt=function(k,f){var s=window.PPThemeStrings;return(s&&s[k])||f};
     const formData=new FormData(form);
     const controls=[...form.querySelectorAll('[data-options] input,[name=quantity],[data-quantity-change]')].map(node=>({node,disabled:node.disabled}));
     controls.forEach(({node})=>node.disabled=true);
-    button.disabled=true;button.textContent='Adding…';
+    button.disabled=true;button.textContent=__ppt('adding','Adding…');
     let added=false;
     try {await request('cart/add.js',{method:'POST',body:formData});added=true;announce(__ppt('added','Added to your cart.'));await loadCart();openDialog('CartDialog');}
     catch(error){if(added){window.location.assign(root+'cart');return;}if(errorNode){errorNode.textContent=error.message;errorNode.hidden=false;}announce(error.message);}
@@ -80,7 +80,7 @@ var __ppt=function(k,f){var s=window.PPThemeStrings;return(s&&s[k])||f};
     const select=section.querySelector('[data-variant-select]');const button=section.querySelector('[data-add-button]');
     const errorNode=section.querySelector('[data-form-error]');errorNode.hidden=true;
     button.disabled=!variant?.available;button.textContent=variant?(variant.available?__ppt('add_to_cart','Add to cart'):__ppt('sold_out','Sold out')):__ppt('unavailable','Unavailable');
-    if(!variant){select.value='';section.querySelector('[data-price]').textContent='—';section.querySelector('[data-compare]').hidden=true;announce('This combination is unavailable.');return;}
+    if(!variant){select.value='';section.querySelector('[data-price]').textContent='—';section.querySelector('[data-compare]').hidden=true;announce(__ppt('unavailable_combination','This combination is unavailable.'));return;}
     select.value=String(variant.id);section.querySelector('[data-price]').textContent=variant.price;
     const compare=section.querySelector('[data-compare]');compare.textContent=variant.compare;compare.hidden=!variant.onSale;
     const input=section.querySelector('[name=quantity]');const rule=variant.quantityRule;

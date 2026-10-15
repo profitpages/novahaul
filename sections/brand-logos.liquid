@@ -3,24 +3,24 @@
 {% endif %}
 {% schema %}
 {
-  "name": "Press and partner logos",
+  "name": "t:sections.brand-logos.name",
   "settings": [
     {
       "type": "select",
       "id": "palette",
-      "label": "Palette",
+      "label": "t:sections.brand-logos.settings.palette.label",
       "options": [
         {
           "value": "paper",
-          "label": "Cream"
+          "label": "t:sections.brand-logos.settings.palette.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Soft surface"
+          "label": "t:sections.brand-logos.settings.palette.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Navy"
+          "label": "t:sections.brand-logos.settings.palette.options__3.label"
         }
       ],
       "default": "paper"
@@ -28,7 +28,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.brand-logos.settings.padding_top.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -38,7 +38,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.brand-logos.settings.padding_bottom.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -48,28 +48,28 @@
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.brand-logos.settings.eyebrow.label",
       "default": "OUR CONNECTIONS"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.brand-logos.settings.heading.label",
       "default": "Press and partners."
     },
     {
       "type": "richtext",
       "id": "intro",
-      "label": "Introduction"
+      "label": "t:sections.brand-logos.settings.intro.label"
     },
     {
       "type": "paragraph",
-      "content": "Use only logos and statements you are authorized to display. Link coverage or partnership details where possible."
+      "content": "t:sections.brand-logos.settings.paragraph__7.content"
     }
   ],
   "presets": [
     {
-      "name": "Press and partner logos",
+      "name": "t:sections.brand-logos.presets.presets__1.name",
       "blocks": [
         {
           "type": "logo"
@@ -95,27 +95,27 @@
   "blocks": [
     {
       "type": "logo",
-      "name": "Authorized logo",
+      "name": "t:sections.brand-logos.blocks.logo.name",
       "settings": [
         {
           "type": "image_picker",
           "id": "logo",
-          "label": "Logo"
+          "label": "t:sections.brand-logos.blocks.logo.settings.logo.label"
         },
         {
           "type": "text",
           "id": "name",
-          "label": "Publication or partner name"
+          "label": "t:sections.brand-logos.blocks.logo.settings.name.label"
         },
         {
           "type": "text",
           "id": "caption",
-          "label": "Context / relationship"
+          "label": "t:sections.brand-logos.blocks.logo.settings.caption.label"
         },
         {
           "type": "url",
           "id": "link",
-          "label": "Coverage or partnership link"
+          "label": "t:sections.brand-logos.blocks.logo.settings.link.label"
         }
       ]
     }

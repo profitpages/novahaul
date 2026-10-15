@@ -1,0 +1,2514 @@
+{
+  "sections": {
+    "before-after": {
+      "name": "Antes y después",
+      "settings": {
+        "palette": {
+          "label": "Paleta de colores",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Introducción"
+        },
+        "before": {
+          "label": "Imagen del antes"
+        },
+        "after": {
+          "label": "Imagen del después"
+        },
+        "before_label": {
+          "label": "Etiqueta del antes"
+        },
+        "after_label": {
+          "label": "Etiqueta del después"
+        },
+        "slider_label": {
+          "label": "Etiqueta del control deslizante"
+        },
+        "note": {
+          "label": "Nota sobre el contexto / las pruebas"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Antes y después"
+        }
+      }
+    },
+    "benefits": {
+      "name": "Notas de servicio",
+      "blocks": {
+        "note": {
+          "name": "Nota de servicio",
+          "settings": {
+            "text": {
+              "label": "Texto"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Notas de servicio"
+        }
+      }
+    },
+    "box-contents": {
+      "name": "Contenido de la caja",
+      "settings": {
+        "palette": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        }
+      },
+      "blocks": {
+        "item": {
+          "name": "Artículo incluido",
+          "settings": {
+            "image": {
+              "label": "Imagen del artículo"
+            },
+            "title": {
+              "label": "Título del artículo"
+            },
+            "quantity": {
+              "label": "Etiqueta de cantidad"
+            },
+            "text": {
+              "label": "Detalles adicionales"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Contenido de la caja"
+        }
+      }
+    },
+    "brand-logos": {
+      "name": "Press and partner logos",
+      "settings": {
+        "palette": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "paragraph__7": {
+          "content": "Usa solo logotipos y afirmaciones que tengas autorización para mostrar. Si es posible, añade un enlace a la cobertura o a los detalles de la colaboración."
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Logotipo autorizado",
+          "settings": {
+            "logo": {
+              "label": "Logotipo"
+            },
+            "name": {
+              "label": "Nombre de la publicación o del colaborador"
+            },
+            "caption": {
+              "label": "Contexto o relación"
+            },
+            "link": {
+              "label": "Enlace a cobertura o colaboración"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Press and partner logos"
+        }
+      }
+    },
+    "bundle-products": {
+      "name": "Bundle product offers",
+      "settings": {
+        "palette": {
+          "label": "Paleta de colores",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Introducción",
+          "info": "Los precios y ahorros del lote se obtienen del producto seleccionado. Crea conjuntos con inventario sincronizado en Shopify Bundles."
+        }
+      },
+      "blocks": {
+        "bundle": {
+          "name": "Producto del lote",
+          "settings": {
+            "product": {
+              "label": "Producto del lote"
+            },
+            "label": {
+              "label": "Insignia opcional"
+            },
+            "text": {
+              "label": "Qué incluye"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Bundle product offers"
+        }
+      }
+    },
+    "collection-cards": {
+      "name": "Shop by need",
+      "settings": {
+        "palette": {
+          "label": "Paleta de colores",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Introducción"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "Categoría",
+          "settings": {
+            "collection": {
+              "label": "Colección"
+            },
+            "title": {
+              "label": "Título"
+            },
+            "image": {
+              "label": "Imagen"
+            },
+            "link": {
+              "label": "Anular enlace"
+            },
+            "asset": {
+              "label": "Nombre de archivo de la imagen del lote"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Shop by need"
+        }
+      }
+    },
+    "collection-tabs": {
+      "name": "Colecciones con pestañas",
+      "settings": {
+        "palette": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "limit": {
+          "label": "Productos por pestaña"
+        },
+        "link_label": {
+          "label": "Etiqueta del enlace a la colección"
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Pestaña de colección",
+          "settings": {
+            "label": {
+              "label": "Etiqueta de la pestaña"
+            },
+            "collection": {
+              "label": "Colección"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Colecciones con pestañas"
+        }
+      }
+    },
+    "comparison": {
+      "name": "Comparación de productos",
+      "settings": {
+        "palette": {
+          "label": "Paleta de colores",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Introducción"
+        },
+        "feature_label": {
+          "label": "Feature column"
+        },
+        "our_label": {
+          "label": "Primera opción"
+        },
+        "other_label": {
+          "label": "Segunda opción"
+        },
+        "source": {
+          "label": "Fuente o fecha de la comparación"
+        }
+      },
+      "blocks": {
+        "row": {
+          "name": "Fila de comparación",
+          "settings": {
+            "feature": {
+              "label": "Característica"
+            },
+            "ours": {
+              "label": "Primera opción"
+            },
+            "other": {
+              "label": "Segunda opción"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Comparación de productos"
+        }
+      }
+    },
+    "compatibility-guide": {
+      "name": "Guía de compatibilidad",
+      "settings": {
+        "palette": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "device_label": {
+          "label": "Etiqueta de la primera columna"
+        },
+        "status_label": {
+          "label": "Etiqueta de la segunda columna"
+        },
+        "note_label": {
+          "label": "Etiqueta de la tercera columna"
+        },
+        "note": {
+          "label": "Nota sobre la fuente / aclaración"
+        }
+      },
+      "blocks": {
+        "device": {
+          "name": "Dispositivo compatible",
+          "settings": {
+            "device": {
+              "label": "Dispositivo o modelo"
+            },
+            "status": {
+              "label": "Estado de compatibilidad"
+            },
+            "note": {
+              "label": "Requisitos / limitaciones"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Guía de compatibilidad"
+        }
+      }
+    },
+    "contact": {
+      "name": "Contacto"
+    },
+    "customer-quotes": {
+      "name": "Testimonios de clientes",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfil"
+          },
+          "options__2": {
+            "label": "Piedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        }
+      },
+      "blocks": {
+        "quote": {
+          "name": "Nota de cliente",
+          "settings": {
+            "quote": {
+              "label": "Cita de cliente"
+            },
+            "name": {
+              "label": "Nombre del cliente"
+            },
+            "detail": {
+              "label": "Detalle adicional"
+            },
+            "rating": {
+              "label": "Valoración en estrellas (0 las oculta)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Testimonios de clientes"
+        }
+      }
+    },
+    "deadline-offer": {
+      "name": "Oferta programada",
+      "settings": {
+        "palette": {
+          "label": "Paleta de colores",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Condiciones reales de la oferta",
+          "info": "Crea el descuento en Shopify e indica aquí las exclusiones."
+        },
+        "end_at": {
+          "label": "Fecha límite ISO con zona horaria",
+          "info": "Ejemplo: 2026-12-31T23:59:59+05:30. Establece la misma fecha límite para tu descuento de Shopify."
+        },
+        "link": {
+          "label": "Enlace a la promoción"
+        },
+        "label": {
+          "label": "Texto del botón"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Oferta programada"
+        }
+      }
+    },
+    "delivery-returns": {
+      "name": "Envíos y devoluciones",
+      "settings": {
+        "palette": {
+          "label": "Paleta de colores",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Introducción"
+        }
+      },
+      "blocks": {
+        "detail": {
+          "name": "Delivery / returns detail",
+          "settings": {
+            "icon": {
+              "label": "Icono",
+              "options__1": {
+                "label": "Bolso"
+              },
+              "options__2": {
+                "label": "Flecha"
+              },
+              "options__3": {
+                "label": "Soporte"
+              }
+            },
+            "title": {
+              "label": "Título"
+            },
+            "text": {
+              "label": "Detalles aprobados de la política"
+            },
+            "page": {
+              "label": "Página con más información"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Envíos y devoluciones"
+        }
+      }
+    },
+    "faq": {
+      "name": "Preguntas y respuestas",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfil"
+          },
+          "options__2": {
+            "label": "Piedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "open_first": {
+          "label": "Abrir la primera respuesta"
+        },
+        "button": {
+          "label": "Texto del enlace"
+        },
+        "link": {
+          "label": "Destino del enlace"
+        }
+      },
+      "blocks": {
+        "question": {
+          "name": "Pregunta",
+          "settings": {
+            "question": {
+              "label": "Pregunta"
+            },
+            "answer": {
+              "label": "Respuesta"
+            },
+            "page": {
+              "label": "Página de respuesta (sustituye el texto)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Preguntas y respuestas"
+        }
+      }
+    },
+    "featured-product": {
+      "name": "Producto destacado",
+      "settings": {
+        "product": {
+          "label": "Producto"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "summary": {
+          "label": "Resumen o ventajas del producto",
+          "info": "Conecta un metafield del producto para añadir texto específico. Si lo dejas en blanco, la descripción del producto se acorta encima de los controles de compra; el contenido completo sigue disponible debajo."
+        },
+        "fit": {
+          "label": "Nota de compatibilidad o ajuste"
+        },
+        "size_page": {
+          "label": "Página de la guía de compatibilidad"
+        },
+        "delivery_note": {
+          "label": "Plazo de entrega aprobado",
+          "info": "Usa fuentes dinámicas específicas del producto si los proveedores son distintos."
+        },
+        "express_checkout": {
+          "label": "Mostrar el pago acelerado de Shopify"
+        },
+        "show_inventory": {
+          "label": "Mostrar la cantidad real de unidades con poco stock"
+        },
+        "inventory_threshold": {
+          "label": "Umbral de poco stock"
+        },
+        "header__10": {
+          "content": "Complementos de Profit Pages"
+        },
+        "pp_qb": {
+          "label": "Mostrar descuentos por cantidad",
+          "info": "Los tramos que configures en Profit Pages → Ofertas de paquetes. Se ocultan en los productos sin una regla."
+        },
+        "pp_qb_heading": {
+          "label": "Título de los descuentos por cantidad"
+        },
+        "pp_bundle": {
+          "label": "Mostrar productos juntos",
+          "info": "El paquete que configures en Profit Pages → Ofertas de paquetes. Se oculta en los productos que no tengan uno."
+        },
+        "pp_bundle_heading": {
+          "label": "Título de productos juntos"
+        },
+        "sticky_cart": {
+          "label": "Añadir al carrito fijo",
+          "info": "Actívalo para este producto destacado. Evita mostrar varias barras de compra fijas en la misma página."
+        }
+      },
+      "blocks": {
+        "accordion": {
+          "name": "Detalles del producto",
+          "settings": {
+            "heading": {
+              "label": "Título"
+            },
+            "content": {
+              "label": "Contenido"
+            },
+            "page": {
+              "label": "Página (sustituye el contenido)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Producto destacado"
+        }
+      }
+    },
+    "featured-products": {
+      "name": "Featured product grid",
+      "settings": {
+        "palette": {
+          "label": "Paleta de colores",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Introducción"
+        },
+        "collection": {
+          "label": "Colección"
+        },
+        "limit": {
+          "label": "Productos"
+        },
+        "label": {
+          "label": "Texto del enlace a la colección"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Featured product grid"
+        }
+      }
+    },
+    "featured-spotlight": {
+      "name": "Producto destacado",
+      "settings": {
+        "palette": {
+          "label": "Paleta de colores",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "product": {
+          "label": "Producto"
+        },
+        "image": {
+          "label": "Imagen alternativa"
+        },
+        "text": {
+          "label": "Ventajas verificadas del producto"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Producto destacado"
+        }
+      }
+    },
+    "footer": {
+      "name": "Pie de página",
+      "settings": {
+        "description": {
+          "label": "Descripción de la marca"
+        }
+      },
+      "blocks": {
+        "menu": {
+          "name": "Columna del menú",
+          "settings": {
+            "heading": {
+              "label": "Título"
+            },
+            "menu": {
+              "label": "Menú"
+            }
+          }
+        }
+      }
+    },
+    "guarantee": {
+      "name": "Garantía y asistencia",
+      "settings": {
+        "palette": {
+          "label": "Paleta de colores",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Condiciones de garantía aprobadas"
+        },
+        "page": {
+          "label": "Página de condiciones completas"
+        },
+        "label": {
+          "label": "Texto del enlace"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Garantía y asistencia"
+        }
+      }
+    },
+    "header": {
+      "name": "Encabezado",
+      "settings": {
+        "menu": {
+          "label": "Menú de navegación"
+        },
+        "tagline": {
+          "label": "Subtítulo del logotipo"
+        },
+        "announcement": {
+          "label": "Anuncio (déjalo en blanco para ocultarlo)"
+        }
+      }
+    },
+    "hero": {
+      "name": "Everyday upgrades hero",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Texto"
+        },
+        "image": {
+          "label": "Imagen principal"
+        },
+        "link": {
+          "label": "Enlace principal"
+        },
+        "label": {
+          "label": "Etiqueta principal"
+        },
+        "secondary_link": {
+          "label": "Enlace secundario"
+        },
+        "secondary_label": {
+          "label": "Etiqueta secundaria"
+        },
+        "note": {
+          "label": "Nota opcional sobre el servicio, verificada"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Everyday upgrades hero"
+        }
+      }
+    },
+    "how-it-works": {
+      "name": "Cómo funciona",
+      "settings": {
+        "palette": {
+          "label": "Paleta de colores",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Introducción"
+        }
+      },
+      "blocks": {
+        "step": {
+          "name": "Paso",
+          "settings": {
+            "image": {
+              "label": "Imagen"
+            },
+            "title": {
+              "label": "Título"
+            },
+            "text": {
+              "label": "Instrucciones"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Cómo funciona"
+        }
+      }
+    },
+    "image-gallery": {
+      "name": "Lifestyle image gallery",
+      "settings": {
+        "palette": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "hint": {
+          "label": "Pista"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Imagen de la galería",
+          "settings": {
+            "image": {
+              "label": "Imagen"
+            },
+            "alt": {
+              "label": "Descripción de la imagen"
+            },
+            "caption": {
+              "label": "Pie de foto"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Lifestyle image gallery"
+        }
+      }
+    },
+    "image-with-text": {
+      "name": "Imagen con texto",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfil"
+          },
+          "options__2": {
+            "label": "Piedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "image": {
+          "label": "Imagen"
+        },
+        "fallback": {
+          "label": "Imagen editorial agrupada",
+          "options__1": {
+            "label": "Espacio de trabajo"
+          },
+          "options__2": {
+            "label": "Historia de lo esencial para comprar"
+          },
+          "options__3": {
+            "label": "Textura"
+          },
+          "options__4": {
+            "label": "Artesanía"
+          },
+          "options__5": {
+            "label": "Armario"
+          },
+          "options__6": {
+            "label": "Imprescindibles para el escritorio"
+          },
+          "options__7": {
+            "label": "Imprescindibles para el bienestar"
+          },
+          "options__8": {
+            "label": "Conjuntos para el día a día"
+          }
+        },
+        "alt": {
+          "label": "Descripción de la imagen"
+        },
+        "text": {
+          "label": "Cuerpo"
+        },
+        "reverse": {
+          "label": "Imagen a la derecha"
+        },
+        "ratio": {
+          "label": "Proporciones de la imagen",
+          "options__1": {
+            "label": "Cuadrada"
+          },
+          "options__2": {
+            "label": "Vertical"
+          },
+          "options__3": {
+            "label": "Horizontal"
+          }
+        },
+        "button": {
+          "label": "Texto del enlace"
+        },
+        "link": {
+          "label": "Destino del enlace"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Imagen con texto"
+        }
+      }
+    },
+    "information-tabs": {
+      "name": "Tabbed product details",
+      "settings": {
+        "palette": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        }
+      },
+      "blocks": {
+        "detail": {
+          "name": "Pestaña de información",
+          "settings": {
+            "title": {
+              "label": "Título"
+            },
+            "content": {
+              "label": "Contenido"
+            },
+            "page": {
+              "label": "Página que sustituye el contenido"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Tabbed product details"
+        }
+      }
+    },
+    "journal-stories": {
+      "name": "Artículos del blog",
+      "settings": {
+        "palette": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "blog": {
+          "label": "Blog"
+        },
+        "limit": {
+          "label": "Artículos"
+        },
+        "label": {
+          "label": "Texto del enlace al artículo"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Artículos del blog"
+        }
+      }
+    },
+    "main-404": {
+      "name": "Página no encontrada"
+    },
+    "main-article": {
+      "name": "Artículo del diario"
+    },
+    "main-blog": {
+      "name": "Listado del diario"
+    },
+    "main-cart": {
+      "name": "Carrito"
+    },
+    "main-collection": {
+      "name": "Colección",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "description": {
+          "label": "Descripción alternativa"
+        },
+        "image": {
+          "label": "Imagen alternativa de colección"
+        },
+        "menu": {
+          "label": "Menú de categorías de colección"
+        },
+        "show_filters": {
+          "label": "Mostrar filtros de colección de Shopify"
+        },
+        "per_page": {
+          "label": "Productos por página"
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Todas las colecciones"
+    },
+    "main-page": {
+      "name": "Página"
+    },
+    "main-password": {
+      "name": "Próximamente"
+    },
+    "main-product": {
+      "name": "Información del producto",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "summary": {
+          "label": "Resumen o ventajas del producto",
+          "info": "Conecta un metafield del producto para añadir texto específico. Si lo dejas en blanco, la descripción del producto se acorta encima de los controles de compra; el contenido completo sigue disponible debajo."
+        },
+        "fit": {
+          "label": "Nota de compatibilidad o ajuste"
+        },
+        "size_page": {
+          "label": "Página de la guía de compatibilidad"
+        },
+        "delivery_note": {
+          "label": "Plazo de entrega aprobado",
+          "info": "Usa fuentes dinámicas específicas del producto si los proveedores son distintos."
+        },
+        "sticky_cart": {
+          "label": "Añadir al carrito fijo"
+        },
+        "express_checkout": {
+          "label": "Mostrar el pago acelerado de Shopify"
+        },
+        "show_inventory": {
+          "label": "Mostrar la cantidad real de unidades con poco stock"
+        },
+        "inventory_threshold": {
+          "label": "Umbral de poco stock"
+        },
+        "header__10": {
+          "content": "Complementos de Profit Pages"
+        },
+        "pp_qb": {
+          "label": "Mostrar descuentos por cantidad",
+          "info": "Los tramos que configures en Profit Pages → Ofertas de paquetes. Se ocultan en los productos sin una regla."
+        },
+        "pp_qb_heading": {
+          "label": "Título de los descuentos por cantidad"
+        },
+        "pp_bundle": {
+          "label": "Mostrar productos juntos",
+          "info": "El paquete que configures en Profit Pages → Ofertas de paquetes. Se oculta en los productos que no tengan uno."
+        },
+        "pp_bundle_heading": {
+          "label": "Título de productos juntos"
+        }
+      },
+      "blocks": {
+        "accordion": {
+          "name": "Detalles del producto",
+          "settings": {
+            "heading": {
+              "label": "Título"
+            },
+            "content": {
+              "label": "Contenido"
+            },
+            "page": {
+              "label": "Página (sustituye el contenido)"
+            }
+          }
+        },
+        "benefit_list": {
+          "name": "Ventajas con emoji",
+          "settings": {
+            "source": {
+              "label": "Ventajas",
+              "options__1": {
+                "label": "Destacados del producto; si no, la lista de abajo"
+              },
+              "options__2": {
+                "label": "Siempre la lista de abajo"
+              }
+            },
+            "items": {
+              "label": "Lista",
+              "info": "Una por línea. Empieza una línea con un emoji para usarlo como marcador."
+            },
+            "marker": {
+              "label": "Marcador",
+              "options__1": {
+                "label": "Emoji al principio de la línea"
+              },
+              "options__2": {
+                "label": "Marca de verificación"
+              },
+              "options__3": {
+                "label": "Punto"
+              }
+            }
+          }
+        },
+        "urgency": {
+          "name": "Texto de urgencia",
+          "settings": {
+            "paragraph__1": {
+              "content": "Solo urgencia real: una cuenta atrás hasta la hora límite de envío del día o una frase tuya verídica. Nunca inventes cifras de existencias o de personas que lo están viendo."
+            },
+            "mode": {
+              "label": "Mostrar",
+              "options__1": {
+                "label": "Cuenta atrás hasta la hora límite de envío"
+              },
+              "options__2": {
+                "label": "Mi propia frase"
+              }
+            },
+            "cutoff_hour": {
+              "label": "Hora límite de envío (hora de la tienda)"
+            },
+            "weekdays_only": {
+              "label": "Envíos solo entre semana"
+            },
+            "before_text": {
+              "label": "Antes de la hora límite",
+              "info": "[time] se convierte en la cuenta atrás."
+            },
+            "after_text": {
+              "label": "Después de la hora límite"
+            },
+            "text": {
+              "label": "Mi propia frase"
+            },
+            "icon": {
+              "label": "Icono",
+              "options__1": {
+                "label": "Reloj"
+              },
+              "options__2": {
+                "label": "Entrega"
+              },
+              "options__3": {
+                "label": "Caja"
+              },
+              "options__4": {
+                "label": "Rayo"
+              },
+              "options__5": {
+                "label": "Regalo"
+              },
+              "options__6": {
+                "label": "Destello"
+              }
+            }
+          }
+        },
+        "discount_code": {
+          "name": "Descuento con un clic",
+          "settings": {
+            "paragraph__1": {
+              "content": "Crea primero el código en el panel de control de Shopify › Descuentos. Al tocar el botón, se copia y se aplica al checkout."
+            },
+            "code": {
+              "label": "Código de descuento"
+            },
+            "title": {
+              "label": "Título"
+            },
+            "text": {
+              "label": "Línea"
+            },
+            "button_label": {
+              "label": "Texto del botón"
+            },
+            "applied_label": {
+              "label": "Etiqueta de aplicado"
+            }
+          }
+        },
+        "checkpoints": {
+          "name": "Hitos de envío",
+          "settings": {
+            "paragraph__1": {
+              "content": "Las fechas se calculan desde hoy según la zona horaria de tu tienda. Indica los plazos reales de preparación y entrega."
+            },
+            "ship_days": {
+              "label": "Días hasta el envío"
+            },
+            "min_days": {
+              "label": "Entrega después de al menos (días)"
+            },
+            "max_days": {
+              "label": "Entrega después de un máximo de (días)"
+            },
+            "skip_weekends": {
+              "label": "Contar solo días laborables"
+            },
+            "ordered_label": {
+              "label": "Primer paso"
+            },
+            "shipped_label": {
+              "label": "Segundo paso"
+            },
+            "delivered_label": {
+              "label": "Tercer paso"
+            }
+          }
+        }
+      }
+    },
+    "main-search": {
+      "name": "Resultados de búsqueda"
+    },
+    "multicolumn": {
+      "name": "Multicolumn features",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfil"
+          },
+          "options__2": {
+            "label": "Piedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "columns": {
+          "label": "Columnas en ordenador"
+        },
+        "show_images": {
+          "label": "Mostrar imágenes"
+        },
+        "ratio": {
+          "label": "Proporciones de la imagen",
+          "options__1": {
+            "label": "Horizontal"
+          },
+          "options__2": {
+            "label": "Cuadrada"
+          },
+          "options__3": {
+            "label": "Vertical"
+          }
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Feature column",
+          "settings": {
+            "image": {
+              "label": "Imagen"
+            },
+            "fallback": {
+              "label": "Imagen editorial agrupada",
+              "options__1": {
+                "label": "Espacio de trabajo"
+              },
+              "options__2": {
+                "label": "Historia de lo esencial para comprar"
+              },
+              "options__3": {
+                "label": "Textura"
+              },
+              "options__4": {
+                "label": "Artesanía"
+              },
+              "options__5": {
+                "label": "Armario"
+              },
+              "options__6": {
+                "label": "Imprescindibles para el escritorio"
+              },
+              "options__7": {
+                "label": "Imprescindibles para el bienestar"
+              },
+              "options__8": {
+                "label": "Conjuntos para el día a día"
+              }
+            },
+            "alt": {
+              "label": "Descripción de la imagen"
+            },
+            "heading": {
+              "label": "Título"
+            },
+            "text": {
+              "label": "Cuerpo"
+            },
+            "button": {
+              "label": "Texto del enlace"
+            },
+            "link": {
+              "label": "Destino del enlace"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Multicolumn features"
+        }
+      }
+    },
+    "multirow": {
+      "name": "Historias en varias filas",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfil"
+          },
+          "options__2": {
+            "label": "Piedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "alternate": {
+          "label": "Alternar posición de las imágenes"
+        }
+      },
+      "blocks": {
+        "row": {
+          "name": "Fila de historia",
+          "settings": {
+            "image": {
+              "label": "Imagen"
+            },
+            "fallback": {
+              "label": "Imagen editorial agrupada",
+              "options__1": {
+                "label": "Espacio de trabajo"
+              },
+              "options__2": {
+                "label": "Historia de lo esencial para comprar"
+              },
+              "options__3": {
+                "label": "Textura"
+              },
+              "options__4": {
+                "label": "Artesanía"
+              },
+              "options__5": {
+                "label": "Armario"
+              },
+              "options__6": {
+                "label": "Imprescindibles para el escritorio"
+              },
+              "options__7": {
+                "label": "Imprescindibles para el bienestar"
+              },
+              "options__8": {
+                "label": "Conjuntos para el día a día"
+              }
+            },
+            "alt": {
+              "label": "Descripción de la imagen"
+            },
+            "eyebrow": {
+              "label": "Antetítulo"
+            },
+            "heading": {
+              "label": "Título"
+            },
+            "text": {
+              "label": "Cuerpo"
+            },
+            "button": {
+              "label": "Texto del enlace"
+            },
+            "link": {
+              "label": "Destino del enlace"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Historias en varias filas"
+        }
+      }
+    },
+    "newsletter": {
+      "name": "Email newsletter",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "description": {
+          "label": "Descripción"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Email newsletter"
+        }
+      }
+    },
+    "payment-policies": {
+      "name": "Pagos y políticas",
+      "settings": {
+        "palette": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "text": {
+          "label": "Información de pago aprobada"
+        },
+        "page": {
+          "label": "Página de ayuda opcional"
+        },
+        "label": {
+          "label": "Texto del enlace de ayuda"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Pagos y políticas"
+        }
+      }
+    },
+    "pp-cart-extras": {
+      "name": "Complementos del carrito"
+    },
+    "pp-reviews": {
+      "name": "Reseñas de productos",
+      "settings": {
+        "heading": {
+          "label": "Título"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Reseñas de productos"
+        }
+      }
+    },
+    "product-finder": {
+      "name": "Guided product finder",
+      "settings": {
+        "palette": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "question": {
+          "label": "Pregunta"
+        },
+        "placeholder": {
+          "label": "Texto del marcador de posición"
+        },
+        "prompt": {
+          "label": "Orientación inicial"
+        },
+        "link_label": {
+          "label": "Etiqueta del enlace a la colección"
+        }
+      },
+      "blocks": {
+        "answer": {
+          "name": "Respuesta y recomendación",
+          "settings": {
+            "label": {
+              "label": "Respuesta"
+            },
+            "product": {
+              "label": "Producto recomendado"
+            },
+            "collection": {
+              "label": "Colección si no se selecciona ningún producto"
+            },
+            "reason": {
+              "label": "Por qué encaja con esta rutina"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Guided product finder"
+        }
+      }
+    },
+    "product-hotspots": {
+      "name": "Shoppable image hotspots",
+      "settings": {
+        "palette": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "image": {
+          "label": "Imagen de estilo de vida"
+        },
+        "alt": {
+          "label": "Descripción de la imagen"
+        }
+      },
+      "blocks": {
+        "product": {
+          "name": "Hotspot product",
+          "settings": {
+            "product": {
+              "label": "Producto"
+            },
+            "x": {
+              "label": "Posición horizontal"
+            },
+            "y": {
+              "label": "Posición vertical"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Shoppable image hotspots"
+        }
+      }
+    },
+    "product-recommendations": {
+      "name": "Productos relacionados",
+      "settings": {
+        "heading": {
+          "label": "Título"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Productos relacionados"
+        }
+      }
+    },
+    "shipping-destinations": {
+      "name": "Destinos de entrega",
+      "settings": {
+        "palette": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "region_label": {
+          "label": "Etiqueta de la primera columna"
+        },
+        "time_label": {
+          "label": "Etiqueta de la segunda columna"
+        },
+        "rate_label": {
+          "label": "Etiqueta de la tercera columna"
+        },
+        "note": {
+          "label": "Nota sobre la preparación, los aranceles y los envíos parciales",
+          "info": "Ajústalo a tus tarifas reales de Shopify y a las estimaciones del proveedor. Indica la moneda y si las estimaciones incluyen la preparación."
+        }
+      },
+      "blocks": {
+        "region": {
+          "name": "Destino de entrega",
+          "settings": {
+            "region": {
+              "label": "País / región"
+            },
+            "window": {
+              "label": "Plazo de entrega aprobado"
+            },
+            "rate": {
+              "label": "Condiciones del coste / la tarifa real"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Destinos de entrega"
+        }
+      }
+    },
+    "shoppable-lookbook": {
+      "name": "Lookbook con compra",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfil"
+          },
+          "options__2": {
+            "label": "Piedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        }
+      },
+      "blocks": {
+        "look": {
+          "name": "Look con compra",
+          "settings": {
+            "image": {
+              "label": "Imagen"
+            },
+            "fallback": {
+              "label": "Imagen editorial agrupada",
+              "options__1": {
+                "label": "Espacio de trabajo"
+              },
+              "options__2": {
+                "label": "Historia de lo esencial para comprar"
+              },
+              "options__3": {
+                "label": "Textura"
+              },
+              "options__4": {
+                "label": "Artesanía"
+              },
+              "options__5": {
+                "label": "Armario"
+              },
+              "options__6": {
+                "label": "Imprescindibles para el escritorio"
+              },
+              "options__7": {
+                "label": "Imprescindibles para el bienestar"
+              },
+              "options__8": {
+                "label": "Conjuntos para el día a día"
+              }
+            },
+            "alt": {
+              "label": "Descripción de la imagen"
+            },
+            "eyebrow": {
+              "label": "Antetítulo"
+            },
+            "heading": {
+              "label": "Título de configuración"
+            },
+            "text": {
+              "label": "Nota del producto"
+            },
+            "product_1": {
+              "label": "Primer producto"
+            },
+            "product_2": {
+              "label": "Segundo producto"
+            },
+            "product_3": {
+              "label": "Tercer producto"
+            },
+            "button": {
+              "label": "Texto del enlace"
+            },
+            "link": {
+              "label": "Destino del enlace"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Lookbook con compra"
+        }
+      }
+    },
+    "specifications": {
+      "name": "Product specifications",
+      "settings": {
+        "palette": {
+          "label": "Paleta de colores",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Introducción"
+        }
+      },
+      "blocks": {
+        "spec": {
+          "name": "Especificación",
+          "settings": {
+            "label": {
+              "label": "Etiqueta"
+            },
+            "value": {
+              "label": "Valor / fuente dinámica"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Product specifications"
+        }
+      }
+    },
+    "support-hub": {
+      "name": "Customer support hub",
+      "settings": {
+        "palette": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        }
+      },
+      "blocks": {
+        "channel": {
+          "name": "Canal de asistencia",
+          "settings": {
+            "icon": {
+              "label": "Icono",
+              "options__1": {
+                "label": "Soporte"
+              },
+              "options__2": {
+                "label": "Respuestas"
+              },
+              "options__3": {
+                "label": "Pedidos"
+              }
+            },
+            "title": {
+              "label": "Título"
+            },
+            "text": {
+              "label": "Descripción / horario de asistencia"
+            },
+            "link": {
+              "label": "Destino de asistencia (página, correo, chat o seguimiento)"
+            },
+            "label": {
+              "label": "Texto del enlace"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Customer support hub"
+        }
+      }
+    },
+    "video-demo": {
+      "name": "Product video demo",
+      "settings": {
+        "palette": {
+          "label": "Paleta de colores",
+          "options__1": {
+            "label": "Crema"
+          },
+          "options__2": {
+            "label": "Superficie suave"
+          },
+          "options__3": {
+            "label": "Azul marino"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "text": {
+          "label": "Introducción"
+        },
+        "video": {
+          "label": "Vídeo de Shopify"
+        },
+        "poster": {
+          "label": "Imagen hasta que se seleccione un vídeo"
+        },
+        "captions": {
+          "label": "URL de subtítulos WebVTT"
+        },
+        "caption_language": {
+          "label": "Código de idioma de los subtítulos"
+        },
+        "caption_label": {
+          "label": "Nombre del idioma de los subtítulos"
+        },
+        "transcript": {
+          "label": "Transcripción"
+        },
+        "link": {
+          "label": "Enlace del botón"
+        },
+        "label": {
+          "label": "Texto del botón"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Product video demo"
+        }
+      }
+    },
+    "video-reviews": {
+      "name": "Reseñas en vídeo vertical",
+      "settings": {
+        "eyebrow": {
+          "label": "Antetítulo"
+        },
+        "heading": {
+          "label": "Título"
+        },
+        "intro": {
+          "label": "Introducción"
+        },
+        "scheme": {
+          "label": "Paleta",
+          "options__1": {
+            "label": "Marfil"
+          },
+          "options__2": {
+            "label": "Piedra"
+          },
+          "options__3": {
+            "label": "Tinta"
+          }
+        },
+        "padding_top": {
+          "label": "Espaciado superior"
+        },
+        "padding_bottom": {
+          "label": "Espaciado inferior"
+        },
+        "hint": {
+          "label": "Texto de la banda"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Reseña en vídeo",
+          "settings": {
+            "video": {
+              "label": "Vídeo de cliente"
+            },
+            "poster": {
+              "label": "Imagen de portada (opcional)"
+            },
+            "fallback": {
+              "label": "Texto de ejemplo del editor",
+              "options__1": {
+                "label": "Imprescindibles para tus compras"
+              },
+              "options__2": {
+                "label": "Espacio de trabajo"
+              },
+              "options__3": {
+                "label": "Bienestar"
+              },
+              "options__4": {
+                "label": "Para cada día"
+              }
+            },
+            "title": {
+              "label": "Título accesible del vídeo"
+            },
+            "name": {
+              "label": "Nombre del cliente o creador"
+            },
+            "quote": {
+              "label": "Cita de cliente"
+            },
+            "rating": {
+              "label": "Valoración en estrellas (0 las oculta)"
+            },
+            "product": {
+              "label": "Producto destacado"
+            },
+            "captions": {
+              "label": "URL del archivo de subtítulos (.vtt)"
+            },
+            "transcript": {
+              "label": "Transcripción del vídeo"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Reseñas en vídeo vertical"
+        }
+      }
+    }
+  },
+  "settings_schema": {
+    "brand_identity": {
+      "name": "Identidad de marca",
+      "settings": {
+        "brand_name": {
+          "label": "Nombre de la marca",
+          "info": "Déjalo en blanco para usar el nombre de tu tienda."
+        },
+        "logo": {
+          "label": "Logotipo (opcional)"
+        },
+        "favicon": {
+          "label": "Favicon"
+        },
+        "instagram_url": {
+          "label": "URL de Instagram"
+        },
+        "pinterest_url": {
+          "label": "URL de Pinterest"
+        }
+      }
+    },
+    "palette": {
+      "name": "Paleta",
+      "settings": {
+        "color_background": {
+          "label": "Fondo"
+        },
+        "color_text": {
+          "label": "Texto"
+        },
+        "color_accent": {
+          "label": "Acento"
+        },
+        "color_surface": {
+          "label": "Superficie"
+        },
+        "color_border": {
+          "label": "Borde"
+        }
+      }
+    },
+    "cart_shipping_message": {
+      "name": "Cart shipping message",
+      "settings": {
+        "shipping_progress": {
+          "label": "Mostrar progreso del envío gratis",
+          "info": "Actívalo solo después de ajustar las tarifas de envío. El umbral se aplica a una moneda y un país de destino."
+        },
+        "shipping_threshold": {
+          "label": "Umbral de envío gratis (unidades enteras de la moneda)"
+        },
+        "shipping_currency": {
+          "label": "Código ISO de la moneda"
+        },
+        "shipping_country": {
+          "label": "Código ISO del país de destino"
+        },
+        "shipping_qualified": {
+          "label": "Mensaje al alcanzar el umbral"
+        }
+      }
+    },
+    "product_images": {
+      "name": "Imágenes de productos",
+      "settings": {
+        "card_ratio": {
+          "label": "Relación de aspecto de la imagen de la tarjeta",
+          "options__1": {
+            "label": "Adaptar a la imagen"
+          },
+          "options__2": {
+            "label": "Cuadrada"
+          },
+          "options__3": {
+            "label": "Vertical"
+          }
+        },
+        "card_image_fit": {
+          "label": "Ajuste de la imagen de la tarjeta",
+          "options__1": {
+            "label": "Mostrar imagen completa"
+          },
+          "options__2": {
+            "label": "Rellenar el marco (recortar)"
+          }
+        },
+        "product_image_fit": {
+          "label": "Ajuste de la imagen de la galería de productos",
+          "options__1": {
+            "label": "Mostrar imagen completa"
+          },
+          "options__2": {
+            "label": "Rellenar el marco (recortar)"
+          },
+          "options__3": {
+            "label": "Adaptar a la imagen"
+          }
+        }
+      }
+    }
+  }
+}

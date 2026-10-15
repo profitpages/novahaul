@@ -4,41 +4,41 @@
 
 {% schema %}
 {
-  "name": "Questions & answers",
+  "name": "t:sections.faq.name",
   "settings": [
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.faq.settings.eyebrow.label",
       "default": "Here to help"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.faq.settings.heading.label",
       "default": "A little clarity."
     },
     {
       "type": "richtext",
       "id": "intro",
-      "label": "Introduction"
+      "label": "t:sections.faq.settings.intro.label"
     },
     {
       "type": "select",
       "id": "scheme",
-      "label": "Palette",
+      "label": "t:sections.faq.settings.scheme.label",
       "options": [
         {
           "value": "paper",
-          "label": "Ivory"
+          "label": "t:sections.faq.settings.scheme.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Stone"
+          "label": "t:sections.faq.settings.scheme.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Ink"
+          "label": "t:sections.faq.settings.scheme.options__3.label"
         }
       ],
       "default": "paper"
@@ -46,7 +46,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.faq.settings.padding_top.label",
       "min": 24,
       "max": 120,
       "step": 8,
@@ -56,7 +56,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.faq.settings.padding_bottom.label",
       "min": 24,
       "max": 120,
       "step": 8,
@@ -66,23 +66,23 @@
     {
       "type": "checkbox",
       "id": "open_first",
-      "label": "Open first answer",
+      "label": "t:sections.faq.settings.open_first.label",
       "default": false
     },
     {
       "type": "text",
       "id": "button",
-      "label": "Link label"
+      "label": "t:sections.faq.settings.button.label"
     },
     {
       "type": "url",
       "id": "link",
-      "label": "Link destination"
+      "label": "t:sections.faq.settings.link.label"
     }
   ],
   "presets": [
     {
-      "name": "Questions & answers",
+      "name": "t:sections.faq.presets.presets__1.name",
       "blocks": [
         {
           "type": "question",
@@ -120,23 +120,23 @@
   "blocks": [
     {
       "type": "question",
-      "name": "Question",
+      "name": "t:sections.faq.blocks.question.name",
       "settings": [
         {
           "type": "text",
           "id": "question",
-          "label": "Question",
+          "label": "t:sections.faq.blocks.question.settings.question.label",
           "default": "How do I find my size?"
         },
         {
           "type": "richtext",
           "id": "answer",
-          "label": "Answer"
+          "label": "t:sections.faq.blocks.question.settings.answer.label"
         },
         {
           "type": "page",
           "id": "page",
-          "label": "Answer page (overrides text)"
+          "label": "t:sections.faq.blocks.question.settings.page.label"
         }
       ]
     }

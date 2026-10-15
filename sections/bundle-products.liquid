@@ -4,24 +4,24 @@
 {% endif %}
 {% schema %}
 {
-  "name": "Bundle product offers",
+  "name": "t:sections.bundle-products.name",
   "settings": [
     {
       "type": "select",
       "id": "palette",
-      "label": "Color palette",
+      "label": "t:sections.bundle-products.settings.palette.label",
       "options": [
         {
           "value": "paper",
-          "label": "Cream"
+          "label": "t:sections.bundle-products.settings.palette.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Soft surface"
+          "label": "t:sections.bundle-products.settings.palette.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Navy"
+          "label": "t:sections.bundle-products.settings.palette.options__3.label"
         }
       ],
       "default": "paper"
@@ -29,7 +29,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.bundle-products.settings.padding_top.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -39,7 +39,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.bundle-products.settings.padding_bottom.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -49,41 +49,41 @@
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.bundle-products.settings.eyebrow.label",
       "default": "MAKE IT A SET"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.bundle-products.settings.heading.label",
       "default": "Better together."
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Introduction",
-      "info": "Bundle prices and savings come from the selected product. Create inventory-aware sets in Shopify Bundles."
+      "label": "t:sections.bundle-products.settings.text.label",
+      "info": "t:sections.bundle-products.settings.text.info"
     }
   ],
   "blocks": [
     {
       "type": "bundle",
-      "name": "Bundle product",
+      "name": "t:sections.bundle-products.blocks.bundle.name",
       "settings": [
         {
           "type": "product",
           "id": "product",
-          "label": "Bundle product"
+          "label": "t:sections.bundle-products.blocks.bundle.settings.product.label"
         },
         {
           "type": "text",
           "id": "label",
-          "label": "Optional badge"
+          "label": "t:sections.bundle-products.blocks.bundle.settings.label.label"
         },
         {
           "type": "richtext",
           "id": "text",
-          "label": "What is included"
+          "label": "t:sections.bundle-products.blocks.bundle.settings.text.label"
         }
       ]
     }
@@ -91,7 +91,7 @@
   "max_blocks": 16,
   "presets": [
     {
-      "name": "Bundle product offers",
+      "name": "t:sections.bundle-products.presets.presets__1.name",
       "blocks": [
         {
           "type": "bundle"

@@ -4,24 +4,24 @@
 {% endif %}
 {% schema %}
 {
-  "name": "Delivery and returns",
+  "name": "t:sections.delivery-returns.name",
   "settings": [
     {
       "type": "select",
       "id": "palette",
-      "label": "Color palette",
+      "label": "t:sections.delivery-returns.settings.palette.label",
       "options": [
         {
           "value": "paper",
-          "label": "Cream"
+          "label": "t:sections.delivery-returns.settings.palette.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Soft surface"
+          "label": "t:sections.delivery-returns.settings.palette.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Navy"
+          "label": "t:sections.delivery-returns.settings.palette.options__3.label"
         }
       ],
       "default": "paper"
@@ -29,7 +29,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.delivery-returns.settings.padding_top.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -39,7 +39,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.delivery-returns.settings.padding_bottom.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -49,42 +49,42 @@
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.delivery-returns.settings.eyebrow.label",
       "default": "FROM CART TO DOORSTEP"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.delivery-returns.settings.heading.label",
       "default": "Know what to expect."
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Introduction"
+      "label": "t:sections.delivery-returns.settings.text.label"
     }
   ],
   "blocks": [
     {
       "type": "detail",
-      "name": "Delivery / returns detail",
+      "name": "t:sections.delivery-returns.blocks.detail.name",
       "settings": [
         {
           "type": "select",
           "id": "icon",
-          "label": "Icon",
+          "label": "t:sections.delivery-returns.blocks.detail.settings.icon.label",
           "options": [
             {
               "value": "bag",
-              "label": "Bag"
+              "label": "t:sections.delivery-returns.blocks.detail.settings.icon.options__1.label"
             },
             {
               "value": "arrow",
-              "label": "Arrow"
+              "label": "t:sections.delivery-returns.blocks.detail.settings.icon.options__2.label"
             },
             {
               "value": "account",
-              "label": "Support"
+              "label": "t:sections.delivery-returns.blocks.detail.settings.icon.options__3.label"
             }
           ],
           "default": "bag"
@@ -92,17 +92,17 @@
         {
           "type": "text",
           "id": "title",
-          "label": "Title"
+          "label": "t:sections.delivery-returns.blocks.detail.settings.title.label"
         },
         {
           "type": "richtext",
           "id": "text",
-          "label": "Approved policy details"
+          "label": "t:sections.delivery-returns.blocks.detail.settings.text.label"
         },
         {
           "type": "page",
           "id": "page",
-          "label": "More information page"
+          "label": "t:sections.delivery-returns.blocks.detail.settings.page.label"
         }
       ]
     }
@@ -110,7 +110,7 @@
   "max_blocks": 16,
   "presets": [
     {
-      "name": "Delivery and returns",
+      "name": "t:sections.delivery-returns.presets.presets__1.name",
       "blocks": [
         {
           "type": "detail",

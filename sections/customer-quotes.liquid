@@ -4,41 +4,41 @@
 
 {% schema %}
 {
-  "name": "Customer testimonials",
+  "name": "t:sections.customer-quotes.name",
   "settings": [
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.customer-quotes.settings.eyebrow.label",
       "default": "SHARED & LOVED"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.customer-quotes.settings.heading.label",
       "default": "Useful finds, shared."
     },
     {
       "type": "richtext",
       "id": "intro",
-      "label": "Introduction"
+      "label": "t:sections.customer-quotes.settings.intro.label"
     },
     {
       "type": "select",
       "id": "scheme",
-      "label": "Palette",
+      "label": "t:sections.customer-quotes.settings.scheme.label",
       "options": [
         {
           "value": "paper",
-          "label": "Ivory"
+          "label": "t:sections.customer-quotes.settings.scheme.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Stone"
+          "label": "t:sections.customer-quotes.settings.scheme.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Ink"
+          "label": "t:sections.customer-quotes.settings.scheme.options__3.label"
         }
       ],
       "default": "stone"
@@ -46,7 +46,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.customer-quotes.settings.padding_top.label",
       "min": 24,
       "max": 120,
       "step": 8,
@@ -56,7 +56,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.customer-quotes.settings.padding_bottom.label",
       "min": 24,
       "max": 120,
       "step": 8,
@@ -66,7 +66,7 @@
   ],
   "presets": [
     {
-      "name": "Customer testimonials",
+      "name": "t:sections.customer-quotes.presets.presets__1.name",
       "blocks": [
         {
           "type": "quote"
@@ -89,27 +89,27 @@
   "blocks": [
     {
       "type": "quote",
-      "name": "Customer note",
+      "name": "t:sections.customer-quotes.blocks.quote.name",
       "settings": [
         {
           "type": "textarea",
           "id": "quote",
-          "label": "Customer quote"
+          "label": "t:sections.customer-quotes.blocks.quote.settings.quote.label"
         },
         {
           "type": "text",
           "id": "name",
-          "label": "Customer name"
+          "label": "t:sections.customer-quotes.blocks.quote.settings.name.label"
         },
         {
           "type": "text",
           "id": "detail",
-          "label": "Additional detail"
+          "label": "t:sections.customer-quotes.blocks.quote.settings.detail.label"
         },
         {
           "type": "range",
           "id": "rating",
-          "label": "Star rating (0 hides stars)",
+          "label": "t:sections.customer-quotes.blocks.quote.settings.rating.label",
           "min": 0,
           "max": 5,
           "step": 1,

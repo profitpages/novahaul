@@ -1,24 +1,24 @@
 {% assign now_seconds = 'now' | date: '%s' | plus: 0 %}{% assign end_seconds = section.settings.end_at | date: '%s' | plus: 0 %}{% if section.settings.end_at != blank and section.settings.link != blank and end_seconds > now_seconds %}<section class="nova-module module-{{ section.settings.palette }}" style="--module-top:{{ section.settings.padding_top }}px;--module-bottom:{{ section.settings.padding_bottom }}px"><div class="container"><div class="offer-layout" data-offer-deadline="{{ section.settings.end_at | escape }}"><div>{% if section.settings.heading != blank %}<div class="module-heading"><span class="eyebrow">{{ section.settings.eyebrow | escape }}</span><h2>{{ section.settings.heading | escape }}</h2><div class="rte module-intro">{{ section.settings.text }}</div></div>{% endif %}</div><div class="offer-action"><time datetime="{{ section.settings.end_at | escape }}" data-countdown>{{ 'theme.offer_ends' | t }} {{ section.settings.end_at | date: '%d %b %Y %H:%M %Z' }}</time><a class="btn" href="{{ section.settings.link }}">{{ section.settings.label | escape }}</a></div></div></div></section>{% elsif request.design_mode %}<div class="empty-module container">{{ 'theme.configure_a_future_iso_deadline_with_tim' | t }}</div>{% endif %}
 {% schema %}
 {
-  "name": "Scheduled offer",
+  "name": "t:sections.deadline-offer.name",
   "settings": [
     {
       "type": "select",
       "id": "palette",
-      "label": "Color palette",
+      "label": "t:sections.deadline-offer.settings.palette.label",
       "options": [
         {
           "value": "paper",
-          "label": "Cream"
+          "label": "t:sections.deadline-offer.settings.palette.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Soft surface"
+          "label": "t:sections.deadline-offer.settings.palette.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Navy"
+          "label": "t:sections.deadline-offer.settings.palette.options__3.label"
         }
       ],
       "default": "paper"
@@ -26,7 +26,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.deadline-offer.settings.padding_top.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -36,7 +36,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.deadline-offer.settings.padding_bottom.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -46,42 +46,42 @@
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.deadline-offer.settings.eyebrow.label",
       "default": "A LITTLE EXTRA"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.deadline-offer.settings.heading.label",
       "default": "An offer worth exploring."
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Actual offer terms",
-      "info": "Create the discount in Shopify and disclose exclusions here."
+      "label": "t:sections.deadline-offer.settings.text.label",
+      "info": "t:sections.deadline-offer.settings.text.info"
     },
     {
       "type": "text",
       "id": "end_at",
-      "label": "ISO deadline with timezone",
-      "info": "Example: 2026-12-31T23:59:59+05:30. Set the same deadline for your Shopify discount."
+      "label": "t:sections.deadline-offer.settings.end_at.label",
+      "info": "t:sections.deadline-offer.settings.end_at.info"
     },
     {
       "type": "url",
       "id": "link",
-      "label": "Promotion link"
+      "label": "t:sections.deadline-offer.settings.link.label"
     },
     {
       "type": "text",
       "id": "label",
-      "label": "Button label",
+      "label": "t:sections.deadline-offer.settings.label.label",
       "default": "Explore the offer"
     }
   ],
   "presets": [
     {
-      "name": "Scheduled offer"
+      "name": "t:sections.deadline-offer.presets.presets__1.name"
     }
   ],
   "disabled_on": {

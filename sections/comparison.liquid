@@ -4,24 +4,24 @@
 {% endif %}
 {% schema %}
 {
-  "name": "Product comparison",
+  "name": "t:sections.comparison.name",
   "settings": [
     {
       "type": "select",
       "id": "palette",
-      "label": "Color palette",
+      "label": "t:sections.comparison.settings.palette.label",
       "options": [
         {
           "value": "paper",
-          "label": "Cream"
+          "label": "t:sections.comparison.settings.palette.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Soft surface"
+          "label": "t:sections.comparison.settings.palette.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Navy"
+          "label": "t:sections.comparison.settings.palette.options__3.label"
         }
       ],
       "default": "paper"
@@ -29,7 +29,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.comparison.settings.padding_top.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -39,7 +39,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.comparison.settings.padding_bottom.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -49,63 +49,63 @@
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.comparison.settings.eyebrow.label",
       "default": "COMPARE THE DETAILS"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.comparison.settings.heading.label",
       "default": "Find the right fit for your day."
     },
     {
       "type": "richtext",
       "id": "text",
-      "label": "Introduction"
+      "label": "t:sections.comparison.settings.text.label"
     },
     {
       "type": "text",
       "id": "feature_label",
-      "label": "Feature column",
+      "label": "t:sections.comparison.settings.feature_label.label",
       "default": "Feature"
     },
     {
       "type": "text",
       "id": "our_label",
-      "label": "First option",
+      "label": "t:sections.comparison.settings.our_label.label",
       "default": "Our product"
     },
     {
       "type": "text",
       "id": "other_label",
-      "label": "Second option",
+      "label": "t:sections.comparison.settings.other_label.label",
       "default": "Alternative"
     },
     {
       "type": "text",
       "id": "source",
-      "label": "Comparison source / date"
+      "label": "t:sections.comparison.settings.source.label"
     }
   ],
   "blocks": [
     {
       "type": "row",
-      "name": "Comparison row",
+      "name": "t:sections.comparison.blocks.row.name",
       "settings": [
         {
           "type": "text",
           "id": "feature",
-          "label": "Feature"
+          "label": "t:sections.comparison.blocks.row.settings.feature.label"
         },
         {
           "type": "text",
           "id": "ours",
-          "label": "First option"
+          "label": "t:sections.comparison.blocks.row.settings.ours.label"
         },
         {
           "type": "text",
           "id": "other",
-          "label": "Second option"
+          "label": "t:sections.comparison.blocks.row.settings.other.label"
         }
       ]
     }
@@ -113,7 +113,7 @@
   "max_blocks": 16,
   "presets": [
     {
-      "name": "Product comparison",
+      "name": "t:sections.comparison.presets.presets__1.name",
       "blocks": [
         {
           "type": "row"

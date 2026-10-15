@@ -3,24 +3,24 @@
 {% endif %}
 {% schema %}
 {
-  "name": "Compatibility guide",
+  "name": "t:sections.compatibility-guide.name",
   "settings": [
     {
       "type": "select",
       "id": "palette",
-      "label": "Palette",
+      "label": "t:sections.compatibility-guide.settings.palette.label",
       "options": [
         {
           "value": "paper",
-          "label": "Cream"
+          "label": "t:sections.compatibility-guide.settings.palette.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Soft surface"
+          "label": "t:sections.compatibility-guide.settings.palette.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Navy"
+          "label": "t:sections.compatibility-guide.settings.palette.options__3.label"
         }
       ],
       "default": "paper"
@@ -28,7 +28,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.compatibility-guide.settings.padding_top.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -38,7 +38,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.compatibility-guide.settings.padding_bottom.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -48,47 +48,47 @@
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.compatibility-guide.settings.eyebrow.label",
       "default": "CHECK BEFORE YOU CHOOSE"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.compatibility-guide.settings.heading.label",
       "default": "Made to fit your setup."
     },
     {
       "type": "richtext",
       "id": "intro",
-      "label": "Introduction"
+      "label": "t:sections.compatibility-guide.settings.intro.label"
     },
     {
       "type": "text",
       "id": "device_label",
-      "label": "First column label",
+      "label": "t:sections.compatibility-guide.settings.device_label.label",
       "default": "Device or model"
     },
     {
       "type": "text",
       "id": "status_label",
-      "label": "Second column label",
+      "label": "t:sections.compatibility-guide.settings.status_label.label",
       "default": "Compatibility"
     },
     {
       "type": "text",
       "id": "note_label",
-      "label": "Third column label",
+      "label": "t:sections.compatibility-guide.settings.note_label.label",
       "default": "Requirements"
     },
     {
       "type": "textarea",
       "id": "note",
-      "label": "Source / clarification note"
+      "label": "t:sections.compatibility-guide.settings.note.label"
     }
   ],
   "presets": [
     {
-      "name": "Compatibility guide",
+      "name": "t:sections.compatibility-guide.presets.presets__1.name",
       "blocks": [
         {
           "type": "device"
@@ -111,22 +111,22 @@
   "blocks": [
     {
       "type": "device",
-      "name": "Compatible device",
+      "name": "t:sections.compatibility-guide.blocks.device.name",
       "settings": [
         {
           "type": "text",
           "id": "device",
-          "label": "Device or model"
+          "label": "t:sections.compatibility-guide.blocks.device.settings.device.label"
         },
         {
           "type": "text",
           "id": "status",
-          "label": "Compatibility status"
+          "label": "t:sections.compatibility-guide.blocks.device.settings.status.label"
         },
         {
           "type": "text",
           "id": "note",
-          "label": "Requirements / limitations"
+          "label": "t:sections.compatibility-guide.blocks.device.settings.note.label"
         }
       ]
     }

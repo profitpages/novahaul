@@ -31,13 +31,30 @@
 
 {% schema %}
 {
-  "name": "Product reviews",
+  "name": "t:sections.pp-reviews.name",
   "tag": "div",
   "settings": [
-    { "type": "text", "id": "heading", "label": "Heading", "default": "Customer reviews" }
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.pp-reviews.settings.heading.label",
+      "default": "Customer reviews"
+    }
   ],
-  "blocks": [{ "type": "@app" }],
-  "enabled_on": { "templates": ["product"] },
-  "presets": [{ "name": "Product reviews" }]
+  "blocks": [
+    {
+      "type": "@app"
+    }
+  ],
+  "enabled_on": {
+    "templates": [
+      "product"
+    ]
+  },
+  "presets": [
+    {
+      "name": "t:sections.pp-reviews.presets.presets__1.name"
+    }
+  ]
 }
 {% endschema %}

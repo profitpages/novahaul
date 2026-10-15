@@ -3,24 +3,24 @@
 {% endif %}
 {% schema %}
 {
-  "name": "Guided product finder",
+  "name": "t:sections.product-finder.name",
   "settings": [
     {
       "type": "select",
       "id": "palette",
-      "label": "Palette",
+      "label": "t:sections.product-finder.settings.palette.label",
       "options": [
         {
           "value": "paper",
-          "label": "Cream"
+          "label": "t:sections.product-finder.settings.palette.options__1.label"
         },
         {
           "value": "stone",
-          "label": "Soft surface"
+          "label": "t:sections.product-finder.settings.palette.options__2.label"
         },
         {
           "value": "ink",
-          "label": "Navy"
+          "label": "t:sections.product-finder.settings.palette.options__3.label"
         }
       ],
       "default": "paper"
@@ -28,7 +28,7 @@
     {
       "type": "range",
       "id": "padding_top",
-      "label": "Top spacing",
+      "label": "t:sections.product-finder.settings.padding_top.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -38,7 +38,7 @@
     {
       "type": "range",
       "id": "padding_bottom",
-      "label": "Bottom spacing",
+      "label": "t:sections.product-finder.settings.padding_bottom.label",
       "min": 0,
       "max": 120,
       "step": 4,
@@ -48,48 +48,48 @@
     {
       "type": "text",
       "id": "eyebrow",
-      "label": "Eyebrow",
+      "label": "t:sections.product-finder.settings.eyebrow.label",
       "default": "FIND YOUR EVERYDAY FIT"
     },
     {
       "type": "text",
       "id": "heading",
-      "label": "Heading",
+      "label": "t:sections.product-finder.settings.heading.label",
       "default": "Start with what you need."
     },
     {
       "type": "richtext",
       "id": "intro",
-      "label": "Introduction"
+      "label": "t:sections.product-finder.settings.intro.label"
     },
     {
       "type": "text",
       "id": "question",
-      "label": "Question",
+      "label": "t:sections.product-finder.settings.question.label",
       "default": "What would you like to make easier?"
     },
     {
       "type": "text",
       "id": "placeholder",
-      "label": "Select placeholder",
+      "label": "t:sections.product-finder.settings.placeholder.label",
       "default": "Choose your routine"
     },
     {
       "type": "text",
       "id": "prompt",
-      "label": "Initial guidance",
+      "label": "t:sections.product-finder.settings.prompt.label",
       "default": "Choose an answer to explore a relevant pick."
     },
     {
       "type": "text",
       "id": "link_label",
-      "label": "Collection link label",
+      "label": "t:sections.product-finder.settings.link_label.label",
       "default": "Explore these finds"
     }
   ],
   "presets": [
     {
-      "name": "Guided product finder",
+      "name": "t:sections.product-finder.presets.presets__1.name",
       "blocks": [
         {
           "type": "answer",
@@ -121,27 +121,27 @@
   "blocks": [
     {
       "type": "answer",
-      "name": "Answer and recommendation",
+      "name": "t:sections.product-finder.blocks.answer.name",
       "settings": [
         {
           "type": "text",
           "id": "label",
-          "label": "Answer"
+          "label": "t:sections.product-finder.blocks.answer.settings.label.label"
         },
         {
           "type": "product",
           "id": "product",
-          "label": "Recommended product"
+          "label": "t:sections.product-finder.blocks.answer.settings.product.label"
         },
         {
           "type": "collection",
           "id": "collection",
-          "label": "Collection if no product selected"
+          "label": "t:sections.product-finder.blocks.answer.settings.collection.label"
         },
         {
           "type": "richtext",
           "id": "reason",
-          "label": "Why it suits this routine"
+          "label": "t:sections.product-finder.blocks.answer.settings.reason.label"
         }
       ]
     }

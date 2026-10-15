@@ -1,0 +1,2514 @@
+{
+  "sections": {
+    "before-after": {
+      "name": "Vorher und nachher",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Einführung"
+        },
+        "before": {
+          "label": "Vorher-Bild"
+        },
+        "after": {
+          "label": "Nachher-Bild"
+        },
+        "before_label": {
+          "label": "Vorher-Beschriftung"
+        },
+        "after_label": {
+          "label": "Nachher-Beschriftung"
+        },
+        "slider_label": {
+          "label": "Slider-Beschriftung"
+        },
+        "note": {
+          "label": "Kontext-/Beleg-Hinweis"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Vorher und nachher"
+        }
+      }
+    },
+    "benefits": {
+      "name": "Servicehinweise",
+      "blocks": {
+        "note": {
+          "name": "Servicehinweis",
+          "settings": {
+            "text": {
+              "label": "Text"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Servicehinweise"
+        }
+      }
+    },
+    "box-contents": {
+      "name": "Lieferumfang",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        }
+      },
+      "blocks": {
+        "item": {
+          "name": "Enthaltener Artikel",
+          "settings": {
+            "image": {
+              "label": "Artikelbild"
+            },
+            "title": {
+              "label": "Artikeltitel"
+            },
+            "quantity": {
+              "label": "Mengenbezeichnung"
+            },
+            "text": {
+              "label": "Zusätzliche Details"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Lieferumfang"
+        }
+      }
+    },
+    "brand-logos": {
+      "name": "Presse- und Partnerlogos",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "paragraph__7": {
+          "content": "Verwende nur Logos und Aussagen, die du anzeigen darfst. Verlinke nach Möglichkeit Berichte oder Partnerschaftsdetails."
+        }
+      },
+      "blocks": {
+        "logo": {
+          "name": "Autorisiertes Logo",
+          "settings": {
+            "logo": {
+              "label": "Logo"
+            },
+            "name": {
+              "label": "Name der Publikation oder des Partners"
+            },
+            "caption": {
+              "label": "Kontext / Beziehung"
+            },
+            "link": {
+              "label": "Link zu Bericht oder Partnerschaft"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Presse- und Partnerlogos"
+        }
+      }
+    },
+    "bundle-products": {
+      "name": "Produktangebote bündeln",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Einführung",
+          "info": "Bundle-Preise und Ersparnisse stammen vom ausgewählten Produkt. Erstelle bestandsabhängige Sets in Shopify Bundles."
+        }
+      },
+      "blocks": {
+        "bundle": {
+          "name": "Bundle-Produkt",
+          "settings": {
+            "product": {
+              "label": "Bundle-Produkt"
+            },
+            "label": {
+              "label": "Optionales Badge"
+            },
+            "text": {
+              "label": "Enthaltene Produkte"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Produktangebote bündeln"
+        }
+      }
+    },
+    "collection-cards": {
+      "name": "Nach Bedarf einkaufen",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Einführung"
+        }
+      },
+      "blocks": {
+        "category": {
+          "name": "Kategorie",
+          "settings": {
+            "collection": {
+              "label": "Kollektion"
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "image": {
+              "label": "Bild"
+            },
+            "link": {
+              "label": "Link überschreiben"
+            },
+            "asset": {
+              "label": "Dateiname des Bundle-Bildes"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Nach Bedarf einkaufen"
+        }
+      }
+    },
+    "collection-tabs": {
+      "name": "Kollektionen mit Tabs",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "limit": {
+          "label": "Produkte pro Tab"
+        },
+        "link_label": {
+          "label": "Bezeichnung des Kollektion-Links"
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "Kollektion-Tab",
+          "settings": {
+            "label": {
+              "label": "Tab-Beschriftung"
+            },
+            "collection": {
+              "label": "Kollektion"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kollektionen mit Tabs"
+        }
+      }
+    },
+    "comparison": {
+      "name": "Produktvergleich",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Einführung"
+        },
+        "feature_label": {
+          "label": "Vorteilsspalte"
+        },
+        "our_label": {
+          "label": "Erste Option"
+        },
+        "other_label": {
+          "label": "Zweite Option"
+        },
+        "source": {
+          "label": "Quelle / Datum des Vergleichs"
+        }
+      },
+      "blocks": {
+        "row": {
+          "name": "Vergleichszeile",
+          "settings": {
+            "feature": {
+              "label": "Merkmal"
+            },
+            "ours": {
+              "label": "Erste Option"
+            },
+            "other": {
+              "label": "Zweite Option"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Produktvergleich"
+        }
+      }
+    },
+    "compatibility-guide": {
+      "name": "Kompatibilitätsleitfaden",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "device_label": {
+          "label": "Bezeichnung der ersten Spalte"
+        },
+        "status_label": {
+          "label": "Bezeichnung der zweiten Spalte"
+        },
+        "note_label": {
+          "label": "Bezeichnung der dritten Spalte"
+        },
+        "note": {
+          "label": "Quellen-/Klarstellungshinweis"
+        }
+      },
+      "blocks": {
+        "device": {
+          "name": "Kompatibles Gerät",
+          "settings": {
+            "device": {
+              "label": "Gerät oder Modell"
+            },
+            "status": {
+              "label": "Kompatibilitätsstatus"
+            },
+            "note": {
+              "label": "Anforderungen / Einschränkungen"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kompatibilitätsleitfaden"
+        }
+      }
+    },
+    "contact": {
+      "name": "Kontakt"
+    },
+    "customer-quotes": {
+      "name": "Kundenbewertungen",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        }
+      },
+      "blocks": {
+        "quote": {
+          "name": "Kundenstimme",
+          "settings": {
+            "quote": {
+              "label": "Kundenzitat"
+            },
+            "name": {
+              "label": "Kundenname"
+            },
+            "detail": {
+              "label": "Zusätzliche Details"
+            },
+            "rating": {
+              "label": "Sternebewertung (0 blendet Sterne aus)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kundenbewertungen"
+        }
+      }
+    },
+    "deadline-offer": {
+      "name": "Geplantes Angebot",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Aktuelle Angebotsbedingungen",
+          "info": "Erstelle den Rabatt in Shopify und gib hier Ausschlüsse an."
+        },
+        "end_at": {
+          "label": "ISO-Frist mit Zeitzone",
+          "info": "Beispiel: 2026-12-31T23:59:59+05:30. Lege dieselbe Frist für deinen Shopify-Rabatt fest."
+        },
+        "link": {
+          "label": "Link zur Aktion"
+        },
+        "label": {
+          "label": "Button-Text"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Geplantes Angebot"
+        }
+      }
+    },
+    "delivery-returns": {
+      "name": "Lieferung und Rückgabe",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Einführung"
+        }
+      },
+      "blocks": {
+        "detail": {
+          "name": "Delivery / returns detail",
+          "settings": {
+            "icon": {
+              "label": "Symbol",
+              "options__1": {
+                "label": "Tasche"
+              },
+              "options__2": {
+                "label": "Pfeil"
+              },
+              "options__3": {
+                "label": "Unterstützung"
+              }
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "text": {
+              "label": "Freigegebene Richtliniendetails"
+            },
+            "page": {
+              "label": "Seite mit weiteren Informationen"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Lieferung und Rückgabe"
+        }
+      }
+    },
+    "faq": {
+      "name": "Fragen & Antworten",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "open_first": {
+          "label": "Erste Antwort öffnen"
+        },
+        "button": {
+          "label": "Linktext"
+        },
+        "link": {
+          "label": "Linkziel"
+        }
+      },
+      "blocks": {
+        "question": {
+          "name": "Frage",
+          "settings": {
+            "question": {
+              "label": "Frage"
+            },
+            "answer": {
+              "label": "Antwort"
+            },
+            "page": {
+              "label": "Antwortseite (überschreibt den Text)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Fragen & Antworten"
+        }
+      }
+    },
+    "featured-product": {
+      "name": "Hervorgehobenes Produkt",
+      "settings": {
+        "product": {
+          "label": "Produkt"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "summary": {
+          "label": "Kurze Produktvorteile / Zusammenfassung",
+          "info": "Verbinde ein Produkt-Metafeld für produktspezifische Texte. Wenn das Feld leer ist, wird die Produktbeschreibung oberhalb der Kaufoptionen gekürzt angezeigt. Die vollständigen Details bleiben weiter unten verfügbar."
+        },
+        "fit": {
+          "label": "Kompatibilitäts- oder Passformhinweis"
+        },
+        "size_page": {
+          "label": "Seite zum Kompatibilitätsleitfaden"
+        },
+        "delivery_note": {
+          "label": "Freigegebene Lieferzeit",
+          "info": "Nutze produktspezifische dynamische Quellen, wenn sich die Lieferanten unterscheiden."
+        },
+        "express_checkout": {
+          "label": "Beschleunigten Checkout von Shopify anzeigen"
+        },
+        "show_inventory": {
+          "label": "Tatsächliche Menge bei niedrigem Lagerbestand anzeigen"
+        },
+        "inventory_threshold": {
+          "label": "Schwellenwert für niedrigen Lagerbestand"
+        },
+        "header__10": {
+          "content": "Profit Pages-Erweiterungen"
+        },
+        "pp_qb": {
+          "label": "Mengenrabatte anzeigen",
+          "info": "Die Rabattstaffeln, die du unter Profit Pages → Bundle-Angebote eingerichtet hast. Wird bei Produkten ohne Regel ausgeblendet."
+        },
+        "pp_qb_heading": {
+          "label": "Überschrift für Mengenrabatte"
+        },
+        "pp_bundle": {
+          "label": "Zusammen gekauft anzeigen",
+          "info": "Das Bundle, das du unter Profit Pages → Bundle-Angebote eingerichtet hast. Wird bei Produkten ohne Bundle ausgeblendet."
+        },
+        "pp_bundle_heading": {
+          "label": "Überschrift für Zusammen gekauft"
+        },
+        "sticky_cart": {
+          "label": "Fixierter „In den Warenkorb“-Button",
+          "info": "Für dieses hervorgehobene Produkt aktivieren. Aktiviere nicht mehrere fixierte Kaufleisten auf derselben Seite."
+        }
+      },
+      "blocks": {
+        "accordion": {
+          "name": "Produktdetails",
+          "settings": {
+            "heading": {
+              "label": "Überschrift"
+            },
+            "content": {
+              "label": "Inhalt"
+            },
+            "page": {
+              "label": "Seite (überschreibt den Inhalt)"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Hervorgehobenes Produkt"
+        }
+      }
+    },
+    "featured-products": {
+      "name": "Featured product grid",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Einführung"
+        },
+        "collection": {
+          "label": "Kollektion"
+        },
+        "limit": {
+          "label": "Produkte"
+        },
+        "label": {
+          "label": "Beschriftung für „Kollektion ansehen“"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Featured product grid"
+        }
+      }
+    },
+    "featured-spotlight": {
+      "name": "Produkthighlight",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "product": {
+          "label": "Produkt"
+        },
+        "image": {
+          "label": "Bild überschreiben"
+        },
+        "text": {
+          "label": "Bestätigte Produktvorteile"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Produkthighlight"
+        }
+      }
+    },
+    "footer": {
+      "name": "Fußzeile",
+      "settings": {
+        "description": {
+          "label": "Markenbeschreibung"
+        }
+      },
+      "blocks": {
+        "menu": {
+          "name": "Menüspalte",
+          "settings": {
+            "heading": {
+              "label": "Überschrift"
+            },
+            "menu": {
+              "label": "Menü"
+            }
+          }
+        }
+      }
+    },
+    "guarantee": {
+      "name": "Garantie und Support",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Freigegebene Garantiebedingungen"
+        },
+        "page": {
+          "label": "Seite mit vollständigen Bedingungen"
+        },
+        "label": {
+          "label": "Linktext"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Garantie und Support"
+        }
+      }
+    },
+    "header": {
+      "name": "Header",
+      "settings": {
+        "menu": {
+          "label": "Navigationsmenü"
+        },
+        "tagline": {
+          "label": "Untertitel des Schriftzugs"
+        },
+        "announcement": {
+          "label": "Ankündigung (zum Ausblenden leer lassen)"
+        }
+      }
+    },
+    "hero": {
+      "name": "Everyday upgrades hero",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Text"
+        },
+        "image": {
+          "label": "Hero-Bild"
+        },
+        "link": {
+          "label": "Primärer Link"
+        },
+        "label": {
+          "label": "Hauptbezeichnung"
+        },
+        "secondary_link": {
+          "label": "Sekundärer Link"
+        },
+        "secondary_label": {
+          "label": "Zusätzliche Bezeichnung"
+        },
+        "note": {
+          "label": "Optionaler Hinweis zu bestätigtem Service"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Everyday upgrades hero"
+        }
+      }
+    },
+    "how-it-works": {
+      "name": "So funktioniert’s",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Einführung"
+        }
+      },
+      "blocks": {
+        "step": {
+          "name": "Schritt",
+          "settings": {
+            "image": {
+              "label": "Bild"
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "text": {
+              "label": "Anleitung"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "So funktioniert’s"
+        }
+      }
+    },
+    "image-gallery": {
+      "name": "Lifestyle-Bildergalerie",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "hint": {
+          "label": "Hinweis"
+        }
+      },
+      "blocks": {
+        "image": {
+          "name": "Galeriebild",
+          "settings": {
+            "image": {
+              "label": "Bild"
+            },
+            "alt": {
+              "label": "Bildbeschreibung"
+            },
+            "caption": {
+              "label": "Bildunterschrift"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Lifestyle-Bildergalerie"
+        }
+      }
+    },
+    "image-with-text": {
+      "name": "Bild mit Text",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "image": {
+          "label": "Bild"
+        },
+        "fallback": {
+          "label": "Kombinierte Redaktion",
+          "options__1": {
+            "label": "Arbeitsbereich"
+          },
+          "options__2": {
+            "label": "Story zu Shopping-Essentials"
+          },
+          "options__3": {
+            "label": "Textur"
+          },
+          "options__4": {
+            "label": "Handwerkskunst"
+          },
+          "options__5": {
+            "label": "Garderobe"
+          },
+          "options__6": {
+            "label": "Essentials für den Schreibtisch"
+          },
+          "options__7": {
+            "label": "Wellness-Essentials"
+          },
+          "options__8": {
+            "label": "Sets für jeden Tag"
+          }
+        },
+        "alt": {
+          "label": "Bildbeschreibung"
+        },
+        "text": {
+          "label": "Text"
+        },
+        "reverse": {
+          "label": "Bild rechts"
+        },
+        "ratio": {
+          "label": "Bildformat",
+          "options__1": {
+            "label": "Quadratisch"
+          },
+          "options__2": {
+            "label": "Hochformat"
+          },
+          "options__3": {
+            "label": "Querformat"
+          }
+        },
+        "button": {
+          "label": "Linktext"
+        },
+        "link": {
+          "label": "Linkziel"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Bild mit Text"
+        }
+      }
+    },
+    "information-tabs": {
+      "name": "Produktdetails mit Tabs",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        }
+      },
+      "blocks": {
+        "detail": {
+          "name": "Informationstab",
+          "settings": {
+            "title": {
+              "label": "Titel"
+            },
+            "content": {
+              "label": "Inhalt"
+            },
+            "page": {
+              "label": "Seite, die Inhalte überschreibt"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Produktdetails mit Tabs"
+        }
+      }
+    },
+    "journal-stories": {
+      "name": "Journal-Beiträge",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "blog": {
+          "label": "Blog"
+        },
+        "limit": {
+          "label": "Artikel"
+        },
+        "label": {
+          "label": "Beschriftung für den Artikellink"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Journal-Beiträge"
+        }
+      }
+    },
+    "main-404": {
+      "name": "Seite nicht gefunden"
+    },
+    "main-article": {
+      "name": "Journalartikel"
+    },
+    "main-blog": {
+      "name": "Journalübersicht"
+    },
+    "main-cart": {
+      "name": "Warenkorb"
+    },
+    "main-collection": {
+      "name": "Kollektion",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "description": {
+          "label": "Ersatzbeschreibung"
+        },
+        "image": {
+          "label": "Ersatzbild für Kollektion"
+        },
+        "menu": {
+          "label": "Kollektion-Kategorienmenü"
+        },
+        "show_filters": {
+          "label": "Shopify-Kollektionfilter anzeigen"
+        },
+        "per_page": {
+          "label": "Produkte pro Seite"
+        }
+      }
+    },
+    "main-list-collections": {
+      "name": "Alle Kollektionen"
+    },
+    "main-page": {
+      "name": "Seite"
+    },
+    "main-password": {
+      "name": "Demnächst verfügbar"
+    },
+    "main-product": {
+      "name": "Produktinformationen",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "summary": {
+          "label": "Kurze Produktvorteile / Zusammenfassung",
+          "info": "Verbinde ein Produkt-Metafeld für produktspezifische Texte. Wenn das Feld leer ist, wird die Produktbeschreibung oberhalb der Kaufoptionen gekürzt angezeigt. Die vollständigen Details bleiben weiter unten verfügbar."
+        },
+        "fit": {
+          "label": "Kompatibilitäts- oder Passformhinweis"
+        },
+        "size_page": {
+          "label": "Seite zum Kompatibilitätsleitfaden"
+        },
+        "delivery_note": {
+          "label": "Freigegebene Lieferzeit",
+          "info": "Nutze produktspezifische dynamische Quellen, wenn sich die Lieferanten unterscheiden."
+        },
+        "sticky_cart": {
+          "label": "Fixierter „In den Warenkorb“-Button"
+        },
+        "express_checkout": {
+          "label": "Beschleunigten Checkout von Shopify anzeigen"
+        },
+        "show_inventory": {
+          "label": "Tatsächliche Menge bei niedrigem Lagerbestand anzeigen"
+        },
+        "inventory_threshold": {
+          "label": "Schwellenwert für niedrigen Lagerbestand"
+        },
+        "header__10": {
+          "content": "Profit Pages-Erweiterungen"
+        },
+        "pp_qb": {
+          "label": "Mengenrabatte anzeigen",
+          "info": "Die Rabattstaffeln, die du unter Profit Pages → Bundle-Angebote eingerichtet hast. Wird bei Produkten ohne Regel ausgeblendet."
+        },
+        "pp_qb_heading": {
+          "label": "Überschrift für Mengenrabatte"
+        },
+        "pp_bundle": {
+          "label": "Zusammen gekauft anzeigen",
+          "info": "Das Bundle, das du unter Profit Pages → Bundle-Angebote eingerichtet hast. Wird bei Produkten ohne Bundle ausgeblendet."
+        },
+        "pp_bundle_heading": {
+          "label": "Überschrift für Zusammen gekauft"
+        }
+      },
+      "blocks": {
+        "accordion": {
+          "name": "Produktdetails",
+          "settings": {
+            "heading": {
+              "label": "Überschrift"
+            },
+            "content": {
+              "label": "Inhalt"
+            },
+            "page": {
+              "label": "Seite (überschreibt den Inhalt)"
+            }
+          }
+        },
+        "benefit_list": {
+          "name": "Vorteile mit Emojis",
+          "settings": {
+            "source": {
+              "label": "Vorteile",
+              "options__1": {
+                "label": "Produkthighlights, sonst die Liste unten"
+              },
+              "options__2": {
+                "label": "Immer die Liste unten"
+              }
+            },
+            "items": {
+              "label": "Liste",
+              "info": "Eine pro Zeile. Beginne eine Zeile mit einem Emoji, um es als Symbol zu verwenden."
+            },
+            "marker": {
+              "label": "Symbol",
+              "options__1": {
+                "label": "Emoji am Zeilenanfang"
+              },
+              "options__2": {
+                "label": "Häkchen"
+              },
+              "options__3": {
+                "label": "Punkt"
+              }
+            }
+          }
+        },
+        "urgency": {
+          "name": "Dringlichkeitstext",
+          "settings": {
+            "paragraph__1": {
+              "content": "Nur echte Dringlichkeit: ein Countdown bis zum täglichen Versandannahmeschluss oder deine eigene zutreffende Zeile. Erfinde keine Lagerbestände oder Besucherzahlen."
+            },
+            "mode": {
+              "label": "Anzeigen",
+              "options__1": {
+                "label": "Countdown bis zum Versandannahmeschluss"
+              },
+              "options__2": {
+                "label": "Meine eigene Zeile"
+              }
+            },
+            "cutoff_hour": {
+              "label": "Versandannahmeschluss (Ladenzeit, Stunde)"
+            },
+            "weekdays_only": {
+              "label": "Versand nur an Werktagen"
+            },
+            "before_text": {
+              "label": "Vor dem Annahmeschluss",
+              "info": "[time] wird zum Countdown."
+            },
+            "after_text": {
+              "label": "Nach dem Annahmeschluss"
+            },
+            "text": {
+              "label": "Meine eigene Zeile"
+            },
+            "icon": {
+              "label": "Symbol",
+              "options__1": {
+                "label": "Uhr"
+              },
+              "options__2": {
+                "label": "Lieferung"
+              },
+              "options__3": {
+                "label": "Box"
+              },
+              "options__4": {
+                "label": "Blitz"
+              },
+              "options__5": {
+                "label": "Geschenk"
+              },
+              "options__6": {
+                "label": "Funkeln"
+              }
+            }
+          }
+        },
+        "discount_code": {
+          "name": "Anklickbarer Rabatt",
+          "settings": {
+            "paragraph__1": {
+              "content": "Erstelle den Rabattcode zuerst im Shopify-Adminbereich unter „Rabatte“. Durch Tippen auf die Schaltfläche wird der Code kopiert und beim Checkout angewendet."
+            },
+            "code": {
+              "label": "Rabattcode"
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "text": {
+              "label": "Linie"
+            },
+            "button_label": {
+              "label": "Button-Text"
+            },
+            "applied_label": {
+              "label": "Bestätigungslabel"
+            }
+          }
+        },
+        "checkpoints": {
+          "name": "Versandstationen",
+          "settings": {
+            "paragraph__1": {
+              "content": "Die Tage werden ab heute in der Zeitzone deines Shops gezählt. Gib deine tatsächlichen Versand- und Lieferzeiten an."
+            },
+            "ship_days": {
+              "label": "Tage bis zum Versand"
+            },
+            "min_days": {
+              "label": "Zustellung nach mindestens (Tagen)"
+            },
+            "max_days": {
+              "label": "Zustellung nach höchstens (Tagen)"
+            },
+            "skip_weekends": {
+              "label": "Nur Werktage zählen"
+            },
+            "ordered_label": {
+              "label": "Erster Schritt"
+            },
+            "shipped_label": {
+              "label": "Zweiter Schritt"
+            },
+            "delivered_label": {
+              "label": "Dritter Schritt"
+            }
+          }
+        }
+      }
+    },
+    "main-search": {
+      "name": "Suchergebnisse"
+    },
+    "multicolumn": {
+      "name": "Mehrspaltige Vorteile",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "columns": {
+          "label": "Spalten auf dem Desktop"
+        },
+        "show_images": {
+          "label": "Bilder anzeigen"
+        },
+        "ratio": {
+          "label": "Bildformat",
+          "options__1": {
+            "label": "Querformat"
+          },
+          "options__2": {
+            "label": "Quadratisch"
+          },
+          "options__3": {
+            "label": "Hochformat"
+          }
+        }
+      },
+      "blocks": {
+        "column": {
+          "name": "Vorteilsspalte",
+          "settings": {
+            "image": {
+              "label": "Bild"
+            },
+            "fallback": {
+              "label": "Kombinierte Redaktion",
+              "options__1": {
+                "label": "Arbeitsbereich"
+              },
+              "options__2": {
+                "label": "Story zu Shopping-Essentials"
+              },
+              "options__3": {
+                "label": "Textur"
+              },
+              "options__4": {
+                "label": "Handwerkskunst"
+              },
+              "options__5": {
+                "label": "Garderobe"
+              },
+              "options__6": {
+                "label": "Essentials für den Schreibtisch"
+              },
+              "options__7": {
+                "label": "Wellness-Essentials"
+              },
+              "options__8": {
+                "label": "Sets für jeden Tag"
+              }
+            },
+            "alt": {
+              "label": "Bildbeschreibung"
+            },
+            "heading": {
+              "label": "Überschrift"
+            },
+            "text": {
+              "label": "Text"
+            },
+            "button": {
+              "label": "Linktext"
+            },
+            "link": {
+              "label": "Linkziel"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Mehrspaltige Vorteile"
+        }
+      }
+    },
+    "multirow": {
+      "name": "Multirow stories",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "alternate": {
+          "label": "Bildpositionen abwechseln"
+        }
+      },
+      "blocks": {
+        "row": {
+          "name": "Geschichtenzeile",
+          "settings": {
+            "image": {
+              "label": "Bild"
+            },
+            "fallback": {
+              "label": "Kombinierte Redaktion",
+              "options__1": {
+                "label": "Arbeitsbereich"
+              },
+              "options__2": {
+                "label": "Story zu Shopping-Essentials"
+              },
+              "options__3": {
+                "label": "Textur"
+              },
+              "options__4": {
+                "label": "Handwerkskunst"
+              },
+              "options__5": {
+                "label": "Garderobe"
+              },
+              "options__6": {
+                "label": "Essentials für den Schreibtisch"
+              },
+              "options__7": {
+                "label": "Wellness-Essentials"
+              },
+              "options__8": {
+                "label": "Sets für jeden Tag"
+              }
+            },
+            "alt": {
+              "label": "Bildbeschreibung"
+            },
+            "eyebrow": {
+              "label": "Dachzeile"
+            },
+            "heading": {
+              "label": "Überschrift"
+            },
+            "text": {
+              "label": "Text"
+            },
+            "button": {
+              "label": "Linktext"
+            },
+            "link": {
+              "label": "Linkziel"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Multirow stories"
+        }
+      }
+    },
+    "newsletter": {
+      "name": "E-Mail-Newsletter",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "description": {
+          "label": "Beschreibung"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "E-Mail-Newsletter"
+        }
+      }
+    },
+    "payment-policies": {
+      "name": "Zahlungen und Richtlinien",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "text": {
+          "label": "Freigegebene Zahlungsinformationen"
+        },
+        "page": {
+          "label": "Optionale Hilfeseite"
+        },
+        "label": {
+          "label": "Beschriftung des Hilfelinks"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Zahlungen und Richtlinien"
+        }
+      }
+    },
+    "pp-cart-extras": {
+      "name": "Warenkorb-Erweiterungen"
+    },
+    "pp-reviews": {
+      "name": "Produktbewertungen",
+      "settings": {
+        "heading": {
+          "label": "Überschrift"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Produktbewertungen"
+        }
+      }
+    },
+    "product-finder": {
+      "name": "Geführte Produktsuche",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "question": {
+          "label": "Frage"
+        },
+        "placeholder": {
+          "label": "Platzhalter für Auswahl"
+        },
+        "prompt": {
+          "label": "Erste Empfehlung"
+        },
+        "link_label": {
+          "label": "Bezeichnung des Kollektion-Links"
+        }
+      },
+      "blocks": {
+        "answer": {
+          "name": "Antwort und Empfehlung",
+          "settings": {
+            "label": {
+              "label": "Antwort"
+            },
+            "product": {
+              "label": "Empfohlenes Produkt"
+            },
+            "collection": {
+              "label": "Kollektion, wenn kein Produkt ausgewählt ist"
+            },
+            "reason": {
+              "label": "Warum es zu dieser Routine passt"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Geführte Produktsuche"
+        }
+      }
+    },
+    "product-hotspots": {
+      "name": "Shoppable image hotspots",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "image": {
+          "label": "Lifestyle-Bild"
+        },
+        "alt": {
+          "label": "Bildbeschreibung"
+        }
+      },
+      "blocks": {
+        "product": {
+          "name": "Hotspot-Produkt",
+          "settings": {
+            "product": {
+              "label": "Produkt"
+            },
+            "x": {
+              "label": "Horizontale Position"
+            },
+            "y": {
+              "label": "Vertikale Position"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Shoppable image hotspots"
+        }
+      }
+    },
+    "product-recommendations": {
+      "name": "Ähnliche Produkte",
+      "settings": {
+        "heading": {
+          "label": "Überschrift"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Ähnliche Produkte"
+        }
+      }
+    },
+    "shipping-destinations": {
+      "name": "Lieferziele",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "region_label": {
+          "label": "Bezeichnung der ersten Spalte"
+        },
+        "time_label": {
+          "label": "Bezeichnung der zweiten Spalte"
+        },
+        "rate_label": {
+          "label": "Bezeichnung der dritten Spalte"
+        },
+        "note": {
+          "label": "Hinweis zu Bearbeitung, Zoll und Teillieferungen",
+          "info": "Stimme die Angaben auf deine tatsächlichen Shopify-Tarife und Lieferantenschätzungen ab. Gib die Währung an und ob die Schätzungen die Bearbeitung einschließen."
+        }
+      },
+      "blocks": {
+        "region": {
+          "name": "Lieferziel",
+          "settings": {
+            "region": {
+              "label": "Land / Region"
+            },
+            "window": {
+              "label": "Freigegebene Lieferzeit"
+            },
+            "rate": {
+              "label": "Tatsächliche Kosten / Tarifbedingungen"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Lieferziele"
+        }
+      }
+    },
+    "shoppable-lookbook": {
+      "name": "Kaufbarer Lookbook",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        }
+      },
+      "blocks": {
+        "look": {
+          "name": "Kaufbarer Look",
+          "settings": {
+            "image": {
+              "label": "Bild"
+            },
+            "fallback": {
+              "label": "Kombinierte Redaktion",
+              "options__1": {
+                "label": "Arbeitsbereich"
+              },
+              "options__2": {
+                "label": "Story zu Shopping-Essentials"
+              },
+              "options__3": {
+                "label": "Textur"
+              },
+              "options__4": {
+                "label": "Handwerkskunst"
+              },
+              "options__5": {
+                "label": "Garderobe"
+              },
+              "options__6": {
+                "label": "Essentials für den Schreibtisch"
+              },
+              "options__7": {
+                "label": "Wellness-Essentials"
+              },
+              "options__8": {
+                "label": "Sets für jeden Tag"
+              }
+            },
+            "alt": {
+              "label": "Bildbeschreibung"
+            },
+            "eyebrow": {
+              "label": "Dachzeile"
+            },
+            "heading": {
+              "label": "Titel der Einrichtung"
+            },
+            "text": {
+              "label": "Produkthinweis"
+            },
+            "product_1": {
+              "label": "Erstes Produkt"
+            },
+            "product_2": {
+              "label": "Zweites Produkt"
+            },
+            "product_3": {
+              "label": "Drittes Produkt"
+            },
+            "button": {
+              "label": "Linktext"
+            },
+            "link": {
+              "label": "Linkziel"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kaufbarer Lookbook"
+        }
+      }
+    },
+    "specifications": {
+      "name": "Produktspezifikationen",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Einführung"
+        }
+      },
+      "blocks": {
+        "spec": {
+          "name": "Spezifikation",
+          "settings": {
+            "label": {
+              "label": "Beschriftung"
+            },
+            "value": {
+              "label": "Wert / dynamische Quelle"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Produktspezifikationen"
+        }
+      }
+    },
+    "support-hub": {
+      "name": "Kundenservice-Center",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        }
+      },
+      "blocks": {
+        "channel": {
+          "name": "Supportkanal",
+          "settings": {
+            "icon": {
+              "label": "Symbol",
+              "options__1": {
+                "label": "Unterstützung"
+              },
+              "options__2": {
+                "label": "Antworten"
+              },
+              "options__3": {
+                "label": "Bestellungen"
+              }
+            },
+            "title": {
+              "label": "Titel"
+            },
+            "text": {
+              "label": "Beschreibung / Supportzeiten"
+            },
+            "link": {
+              "label": "Supportziel (Seite, E-Mail, Chat oder Sendungsverfolgung)"
+            },
+            "label": {
+              "label": "Linktext"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Kundenservice-Center"
+        }
+      }
+    },
+    "video-demo": {
+      "name": "Produktvideo-Demo",
+      "settings": {
+        "palette": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Creme"
+          },
+          "options__2": {
+            "label": "Sanfte Fläche"
+          },
+          "options__3": {
+            "label": "Marineblau"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "text": {
+          "label": "Einführung"
+        },
+        "video": {
+          "label": "Shopify-Video"
+        },
+        "poster": {
+          "label": "Bild bis zur Videoauswahl"
+        },
+        "captions": {
+          "label": "WebVTT-Untertitel-URL"
+        },
+        "caption_language": {
+          "label": "Sprachcode der Untertitel"
+        },
+        "caption_label": {
+          "label": "Sprachbezeichnung der Untertitel"
+        },
+        "transcript": {
+          "label": "Transkript"
+        },
+        "link": {
+          "label": "Button-Link"
+        },
+        "label": {
+          "label": "Button-Text"
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Produktvideo-Demo"
+        }
+      }
+    },
+    "video-reviews": {
+      "name": "Portrait video reviews",
+      "settings": {
+        "eyebrow": {
+          "label": "Dachzeile"
+        },
+        "heading": {
+          "label": "Überschrift"
+        },
+        "intro": {
+          "label": "Einführung"
+        },
+        "scheme": {
+          "label": "Farbpalette",
+          "options__1": {
+            "label": "Elfenbein"
+          },
+          "options__2": {
+            "label": "Stein"
+          },
+          "options__3": {
+            "label": "Tinte"
+          }
+        },
+        "padding_top": {
+          "label": "Abstand oben"
+        },
+        "padding_bottom": {
+          "label": "Abstand unten"
+        },
+        "hint": {
+          "label": "Titel der Leiste"
+        }
+      },
+      "blocks": {
+        "review": {
+          "name": "Video-Bewertung",
+          "settings": {
+            "video": {
+              "label": "Kundenvideo"
+            },
+            "poster": {
+              "label": "Titelbild (optional)"
+            },
+            "fallback": {
+              "label": "Platzhalter im Editor",
+              "options__1": {
+                "label": "Einkaufs-Essentials"
+              },
+              "options__2": {
+                "label": "Arbeitsbereich"
+              },
+              "options__3": {
+                "label": "Wellness"
+              },
+              "options__4": {
+                "label": "Für jeden Tag"
+              }
+            },
+            "title": {
+              "label": "Barrierefreier Videotitel"
+            },
+            "name": {
+              "label": "Name des Kunden oder Creators"
+            },
+            "quote": {
+              "label": "Kundenzitat"
+            },
+            "rating": {
+              "label": "Sternebewertung (0 blendet Sterne aus)"
+            },
+            "product": {
+              "label": "Hervorgehobenes Produkt"
+            },
+            "captions": {
+              "label": "URL der Untertiteldatei (.vtt)"
+            },
+            "transcript": {
+              "label": "Videotranskript"
+            }
+          }
+        }
+      },
+      "presets": {
+        "presets__1": {
+          "name": "Portrait video reviews"
+        }
+      }
+    }
+  },
+  "settings_schema": {
+    "brand_identity": {
+      "name": "Markenidentität",
+      "settings": {
+        "brand_name": {
+          "label": "Markenname",
+          "info": "Lass das Feld leer, um deinen Shopnamen zu verwenden."
+        },
+        "logo": {
+          "label": "Logo (optional)"
+        },
+        "favicon": {
+          "label": "Favicon"
+        },
+        "instagram_url": {
+          "label": "Instagram-URL"
+        },
+        "pinterest_url": {
+          "label": "Pinterest-URL"
+        }
+      }
+    },
+    "palette": {
+      "name": "Farbpalette",
+      "settings": {
+        "color_background": {
+          "label": "Hintergrund"
+        },
+        "color_text": {
+          "label": "Text"
+        },
+        "color_accent": {
+          "label": "Akzent"
+        },
+        "color_surface": {
+          "label": "Fläche"
+        },
+        "color_border": {
+          "label": "Rahmen"
+        }
+      }
+    },
+    "cart_shipping_message": {
+      "name": "Cart shipping message",
+      "settings": {
+        "shipping_progress": {
+          "label": "Fortschritt zum kostenlosen Versand anzeigen",
+          "info": "Aktiviere diese Option erst, wenn deine Versandtarife übereinstimmen. Der Schwellenwert gilt für eine Währung und ein Zielland."
+        },
+        "shipping_threshold": {
+          "label": "Schwellenwert für kostenlosen Versand (ganze Währungseinheiten)"
+        },
+        "shipping_currency": {
+          "label": "ISO-Währungscode"
+        },
+        "shipping_country": {
+          "label": "ISO-Ländercode des Ziels"
+        },
+        "shipping_qualified": {
+          "label": "Nachricht bei erreichtem Schwellenwert"
+        }
+      }
+    },
+    "product_images": {
+      "name": "Produktbilder",
+      "settings": {
+        "card_ratio": {
+          "label": "Seitenverhältnis des Kartenbilds",
+          "options__1": {
+            "label": "An Bild anpassen"
+          },
+          "options__2": {
+            "label": "Quadratisch"
+          },
+          "options__3": {
+            "label": "Hochformat"
+          }
+        },
+        "card_image_fit": {
+          "label": "Passform des Kartenbilds",
+          "options__1": {
+            "label": "Ganzes Bild anzeigen"
+          },
+          "options__2": {
+            "label": "Rahmen füllen (zuschneiden)"
+          }
+        },
+        "product_image_fit": {
+          "label": "Passform der Produktgaleriebilder",
+          "options__1": {
+            "label": "Ganzes Bild anzeigen"
+          },
+          "options__2": {
+            "label": "Rahmen füllen (zuschneiden)"
+          },
+          "options__3": {
+            "label": "An Bild anpassen"
+          }
+        }
+      }
+    }
+  }
+}
